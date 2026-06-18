@@ -60,3 +60,7 @@
 - [VEED](Provider-Veed)
 - [Videography](Provider-Videography)
 - [Wan (Alibaba)](Provider-Wan)
+
+**More**
+
+- [Changelog](Changelog)
