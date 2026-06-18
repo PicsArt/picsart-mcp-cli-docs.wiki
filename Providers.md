@@ -1,31 +1,33 @@
 # Providers
 
-The **28 providers** behind Picsart AI Playground. Each page lists its models with CLI + MCP examples, a parameters table, and links to the vendor + official API docs.
+The **30 providers** behind Picsart AI Playground. Each page lists its models with CLI + MCP examples, a parameters table, and links to the vendor + official API docs.
 
 | Provider | Models | Modes |
 |---|---|---|
-| [Recraft](Provider-Recraft) | 20 | image |
+| [Recraft](Provider-Recraft) | 22 | image |
+| [Kling](Provider-Kling) | 19 | audio · image · video |
 | [Google](Provider-Google) | 13 | audio · image · video |
-| [Kling](Provider-Kling) | 13 | audio · image · video |
 | [ElevenLabs](Provider-Elevenlabs) | 10 | audio |
+| [Luma](Provider-Luma) | 9 | image · video |
 | [Topaz](Provider-Topaz) | 9 | image |
+| [LTX (Lightricks)](Provider-Ltx) | 8 | video |
+| [OpenAI](Provider-Openai) | 8 | audio · image · video |
+| [Seedance](Provider-Seedance) | 8 | video |
+| [Grok (xAI)](Provider-Grok) | 7 | audio · image · video |
 | [Picsart](Provider-Picsart) | 7 | image |
-| [Grok (xAI)](Provider-Grok) | 6 | audio · image · video |
-| [Luma](Provider-Luma) | 6 | image · video |
-| [Seedance](Provider-Seedance) | 6 | video |
+| [Wan (Alibaba)](Provider-Wan) | 7 | image · video |
+| [PixVerse](Provider-Pixverse) | 6 | video |
+| [Runway](Provider-Runway) | 6 | video |
 | [Flux (Black Forest Labs)](Provider-Flux) | 5 | image |
-| [LTX (Lightricks)](Provider-Ltx) | 5 | video |
 | [MiniMax](Provider-Minimax) | 5 | audio · video |
-| [OpenAI](Provider-Openai) | 5 | image · video |
-| [Runway](Provider-Runway) | 4 | video |
-| [Wan (Alibaba)](Provider-Wan) | 4 | video |
+| [Qwen (Alibaba)](Provider-Qwen) | 4 | image |
 | [Happy Horse](Provider-Happyhorse) | 3 | video |
+| [Ideogram](Provider-Ideogram) | 3 | image |
 | [Pika](Provider-Pika) | 3 | video |
-| [Qwen (Alibaba)](Provider-Qwen) | 3 | image |
+| [Seedream](Provider-Seedream) | 3 | image |
 | [ByteDance](Provider-Bytedance) | 2 | video |
-| [Ideogram](Provider-Ideogram) | 2 | image |
-| [Seedream](Provider-Seedream) | 2 | image |
 | [VEED](Provider-Veed) | 2 | video |
+| [Async](Provider-Async) | 1 | audio |
 | [Creatify](Provider-Creatify) | 1 | video |
 | [HeyGen](Provider-Heygen) | 1 | video |
 | [Hunyuan](Provider-Hunyuan) | 1 | image |

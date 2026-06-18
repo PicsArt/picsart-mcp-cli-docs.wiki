@@ -19,16 +19,16 @@ gen-ai generate -m flux-2-pro -p "studio shot of a ceramic cup, soft light" --ar
 |---|---|---|
 | [Google](Provider-Google) | Nano Banana Pro, Nano Banana 2, Nano Banana | Top-tier generation + natural-language editing, up to 4K |
 | [Flux](Provider-Flux) | Flux 2 Pro / Max / Flex, Flux Kontext | Crisp, controllable; reference-guided editing |
-| OpenAI | GPT Image 2, GPT Image 1.5 | Strong text rendering & instruction following |
-| Recraft | Recraft V4.1 family (20) | True vector / SVG output |
-| Ideogram | Ideogram v3, Character | Best-in-class typography |
-| Seedream | Seedream 5.0 Lite, 4.5 | High-detail photoreal |
-| Qwen | Qwen 2 / Pro, Edit Plus | Generation + editing |
-| Luma | UNI-1, UNI-1 Max | Fast creative generation |
-| Hunyuan | Hunyuan V3 | — |
-| Reve | Reve | — |
-| Picsart | SANA-Sprint, Image Edit, Makeup, Change/Remove BG, Enhance | Picsart-native editing tools |
-| Topaz | Upscale + Enhance family (9) | Upscaling & restoration |
+| [OpenAI](Provider-Openai) | GPT Image 2, GPT Image 1.5 | Strong text rendering & instruction following |
+| [Recraft](Provider-Recraft) | Recraft V4.1 family (20) | True vector / SVG output |
+| [Ideogram](Provider-Ideogram) | Ideogram v3, Character | Best-in-class typography |
+| [Seedream](Provider-Seedream) | Seedream 5.0 Lite, 4.5 | High-detail photoreal |
+| [Qwen](Provider-Qwen) | Qwen 2 / Pro, Edit Plus | Generation + editing |
+| [Luma](Provider-Luma) | UNI-1, UNI-1 Max | Fast creative generation |
+| [Hunyuan](Provider-Hunyuan) | Hunyuan V3 | — |
+| [Reve](Provider-Reve) | Reve | — |
+| [Picsart](Provider-Picsart) | SANA-Sprint, Image Edit, Makeup, Change/Remove BG, Enhance | Picsart-native editing tools |
+| [Topaz](Provider-Topaz) | Upscale + Enhance family (9) | Upscaling & restoration |
 
 ## Editing shortcuts
 

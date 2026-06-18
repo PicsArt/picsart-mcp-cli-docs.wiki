@@ -28,9 +28,9 @@ gen-ai generate -m eleven-v3 -p "Welcome to Picsart AI Playground."
 |---|---|---|
 | [ElevenLabs](Provider-Elevenlabs) | 10 — v3, Multilingual v2, SFX, STS, Dubbing, Voice Design, Audio Isolation, Voice Previews | The most complete voice suite |
 | [Google](Provider-Google) | Gemini 2.5 Flash/Pro TTS, Lyria 3 Clip/Pro | High-quality TTS + music |
-| Kling | Kling T2A, V2A | Text-to-audio & video-to-audio scoring |
-| MiniMax | MiniMax Music v2 | Full original tracks from a prompt |
-| Grok | Grok TTS | Fast natural speech |
+| [Kling](Provider-Kling) | Kling T2A, V2A | Text-to-audio & video-to-audio scoring |
+| [MiniMax](Provider-Minimax) | MiniMax Music v2 | Full original tracks from a prompt |
+| [Grok](Provider-Grok) | Grok TTS | Fast natural speech |
 
 ## Common audio parameters
 

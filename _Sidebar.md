@@ -30,6 +30,7 @@
 **Providers**
 
 - [All providers](Providers)
+- [Async](Provider-Async)
 - [ByteDance](Provider-Bytedance)
 - [Creatify](Provider-Creatify)
 - [ElevenLabs](Provider-Elevenlabs)
@@ -48,6 +49,7 @@
 - [OVI](Provider-Ovi)
 - [Picsart](Provider-Picsart)
 - [Pika](Provider-Pika)
+- [PixVerse](Provider-Pixverse)
 - [Qwen (Alibaba)](Provider-Qwen)
 - [Recraft](Provider-Recraft)
 - [Reve](Provider-Reve)
