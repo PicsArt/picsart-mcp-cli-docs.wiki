@@ -1,0 +1,60 @@
+### Picsart CLI & MCP
+
+**Getting Started**
+
+- [Introduction](Introduction)
+- [Installation](Installation)
+- [Authentication](Authentication)
+
+**Interfaces**
+
+- [CLI Quickstart](CLI-Quickstart)
+- [MCP Quickstart](MCP-Quickstart)
+- [Skills](Skills)
+
+**Concepts**
+
+- [Generating media](Generating-Media)
+- [Files & Drive](Files-and-Drive)
+- [Pricing](Pricing)
+- [Batch](Batch)
+
+**Model Reference**
+
+- [Overview](Model-Reference)
+- [Model Catalog](Model-Catalog)
+- [Image](Image-Generation)
+- [Video](Video-Generation)
+- [Audio](Audio-Generation)
+
+**Providers**
+
+- [All providers](Providers)
+- [ByteDance](Provider-Bytedance)
+- [Creatify](Provider-Creatify)
+- [ElevenLabs](Provider-Elevenlabs)
+- [Flux (Black Forest Labs)](Provider-Flux)
+- [Google](Provider-Google)
+- [Grok (xAI)](Provider-Grok)
+- [Happy Horse](Provider-Happyhorse)
+- [HeyGen](Provider-Heygen)
+- [Hunyuan](Provider-Hunyuan)
+- [Ideogram](Provider-Ideogram)
+- [Kling](Provider-Kling)
+- [LTX (Lightricks)](Provider-Ltx)
+- [Luma](Provider-Luma)
+- [MiniMax](Provider-Minimax)
+- [OpenAI](Provider-Openai)
+- [OVI](Provider-Ovi)
+- [Picsart](Provider-Picsart)
+- [Pika](Provider-Pika)
+- [Qwen (Alibaba)](Provider-Qwen)
+- [Recraft](Provider-Recraft)
+- [Reve](Provider-Reve)
+- [Runway](Provider-Runway)
+- [Seedance](Provider-Seedance)
+- [Seedream](Provider-Seedream)
+- [Topaz](Provider-Topaz)
+- [VEED](Provider-Veed)
+- [Videography](Provider-Videography)
+- [Wan (Alibaba)](Provider-Wan)
