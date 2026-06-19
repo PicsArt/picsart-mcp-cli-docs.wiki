@@ -12,9 +12,9 @@ The full Picsart AI Playground catalog: **176 models** from **30 providers**, ac
 
 | Mode | Models | Browse |
 |---|---|---|
-| 🖼️ Image | 65 | [Image generation](Image-Generation) |
-| 🎬 Video | 58 | [Video generation](Video-Generation) |
-| 🔊 Audio | 18 | [Audio generation](Audio-Generation) |
+| 🖼️ Image | 77 | [Image generation](Image-Generation) |
+| 🎬 Video | 78 | [Video generation](Video-Generation) |
+| 🔊 Audio | 21 | [Audio generation](Audio-Generation) |
 
 ## Providers
 
