@@ -30,6 +30,7 @@
 **Providers**
 
 - [All providers](Providers)
+- [Anthropic](Provider-Anthropic)
 - [Async](Provider-Async)
 - [ByteDance](Provider-Bytedance)
 - [Creatify](Provider-Creatify)

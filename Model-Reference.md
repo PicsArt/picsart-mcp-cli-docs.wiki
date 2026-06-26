@@ -1,6 +1,6 @@
 # Model Reference
 
-The full Picsart AI Playground catalog: **176 models** from **30 providers**, across image, video, and audio. Every model is usable from both the [gen-ai CLI](CLI-Quickstart) and the [MCP server](MCP-Quickstart) with the same id.
+The full Picsart AI Playground catalog: **165 models** from **31 providers**, across image, video, audio, and text. Every model is usable from both the [gen-ai CLI](CLI-Quickstart) and the [MCP server](MCP-Quickstart) with the same id.
 
 <div class="reference-cta">
 
@@ -12,13 +12,14 @@ The full Picsart AI Playground catalog: **176 models** from **30 providers**, ac
 
 | Mode | Models | Browse |
 |---|---|---|
-| 🖼️ Image | 77 | [Image generation](Image-Generation) |
-| 🎬 Video | 78 | [Video generation](Video-Generation) |
-| 🔊 Audio | 21 | [Audio generation](Audio-Generation) |
+| 🖼️ Image | 67 | [Image generation](Image-Generation) |
+| 🎬 Video | 74 | [Video generation](Video-Generation) |
+| 🔊 Audio | 19 | [Audio generation](Audio-Generation) |
+| 📝 Text | 5 | [Text & analysis](Text-And-Analysis) |
 
 ## Providers
 
-All **30 providers** have a dedicated reference page. Browse them as cards on the **[Providers →](Providers)** page, or pick a model directly from the **[Model Catalog →](Model-Catalog)**.
+All **31 providers** have a dedicated reference page. Browse them as cards on the **[Providers →](Providers)** page, or pick a model directly from the **[Model Catalog →](Model-Catalog)**.
 
 ## How to read a provider page
 

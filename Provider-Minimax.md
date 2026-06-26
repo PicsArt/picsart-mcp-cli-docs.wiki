@@ -1,6 +1,6 @@
 # MiniMax
 
-**Modes:** video, audio · **Models:** 5
+**Modes:** video · audio · **Models:** 5
 
 **Vendor:** [MiniMax](https://platform.minimax.io/docs) · **Official API docs:** [MiniMax Platform — Video Generation](https://platform.minimax.io/docs/guides/video-generation)
 

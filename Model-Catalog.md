@@ -1,8 +1,8 @@
 # Model Catalog
 
-All **176 models** from **30 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
+All **165 models** from **31 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
 
-## Image (77)
+## Image (67)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -24,31 +24,22 @@ All **176 models** from **30 providers**. Every model works from both the [CLI Q
 | Ideogram Character | `ideogram-character` | [Ideogram](Provider-Ideogram) | Image→Image |
 | Ideogram v3 | `ideogram-v3` | [Ideogram](Provider-Ideogram) | Text→Image |
 | Kling 3.0 Image | `kling-3.0-image` | [Kling](Provider-Kling) | Text→Image |
-| Kling Multi-Image | `kling-multi-image` | [Kling](Provider-Kling) | Image→Image |
-| Kling Multi-Image V2.1 | `kling-multi-image-v2-1` | [Kling](Provider-Kling) | Image→Image |
 | Kling O1 Image | `kling-o1-image` | [Kling](Provider-Kling) | Text→Image |
-| Kling V1.5 Image | `kling-v1-5-image` | [Kling](Provider-Kling) | Text→Image |
-| Kling V2 Image | `kling-v2-image` | [Kling](Provider-Kling) | Text→Image |
 | Kling V2 New Image | `kling-v2-new-image` | [Kling](Provider-Kling) | Text→Image |
-| Kling V2.1 Image | `kling-v2-1-image` | [Kling](Provider-Kling) | Text→Image |
 | Luma UNI-1 | `luma-uni-1` | [Luma](Provider-Luma) | Text→Image |
 | Luma UNI-1 Max | `luma-uni-1-max` | [Luma](Provider-Luma) | Text→Image |
-| GPT Image 1 | `gpt-image-1` | [OpenAI](Provider-Openai) | Text→Image |
 | GPT Image 1.5 | `gpt-image-1.5` | [OpenAI](Provider-Openai) | Text→Image |
 | GPT Image 2 | `gpt-image-2` | [OpenAI](Provider-Openai) | Text→Image |
 | Enhance | `picsart-enhance` | [Picsart](Provider-Picsart) | Image→Image |
-| Flux 2 Klein 4B | `picsart-flux-klein` | [Picsart](Provider-Picsart) | Text→Image |
+| Flux 2 Klein 4B | `picsart-flux-2-klein` | [Picsart](Provider-Picsart) | Text→Image |
 | Picsart Change Background | `picsart-change-bg` | [Picsart](Provider-Picsart) | Image→Image |
 | Picsart Image Edit | `picsart-qwen-image-edit` | [Picsart](Provider-Picsart) | Image→Image |
 | Picsart Makeup | `picsart-qwen-makeup` | [Picsart](Provider-Picsart) | Image→Image |
 | Picsart SANA-Sprint | `picsart-sana-sprint-v1` | [Picsart](Provider-Picsart) | Text→Image |
 | Remove Background | `picsart-sod-v8-2` | [Picsart](Provider-Picsart) | Image→Image |
-| Qwen | `qwen` | [Qwen (Alibaba)](Provider-Qwen) | Text→Image |
 | Qwen 2 | `qwen-image-2` | [Qwen (Alibaba)](Provider-Qwen) | Text→Image |
 | Qwen 2 Pro | `qwen-image-2-pro` | [Qwen (Alibaba)](Provider-Qwen) | Text→Image |
 | Qwen Edit Plus | `qwen-image-edit-plus` | [Qwen (Alibaba)](Provider-Qwen) | Image→Image |
-| Recraft 20B | `recraftv2` | [Recraft](Provider-Recraft) | Text→Image |
-| Recraft 20B Vector | `recraftv2_vector` | [Recraft](Provider-Recraft) | Text→Image |
 | Recraft Creative Upscale | `recraft-creative-upscale` | [Recraft](Provider-Recraft) | Image→Image |
 | Recraft Crisp Upscale | `recraft-crisp-upscale` | [Recraft](Provider-Recraft) | Image→Image |
 | Recraft Explore | `recraft-explore` | [Recraft](Provider-Recraft) | Text→Image |
@@ -70,7 +61,7 @@ All **176 models** from **30 providers**. Every model works from both the [CLI Q
 | Recraft V4.1 Vector | `recraftv4_1_vector` | [Recraft](Provider-Recraft) | Text→Image |
 | Recraft Vectorize | `recraft-vectorize` | [Recraft](Provider-Recraft) | Image→Image |
 | Reve | `reve` | [Reve](Provider-Reve) | Text→Image |
-| Seedream 4.0 | `seedream-4.0` | [Seedream](Provider-Seedream) | Text→Image |
+| Runway Gen4 Ref | `runway-gen4-ref` | [Runway](Provider-Runway) | Image→Image |
 | Seedream 4.5 | `seedream-4.5` | [Seedream](Provider-Seedream) | Text→Image |
 | Seedream 5.0 Lite | `seedream-5.0-lite` | [Seedream](Provider-Seedream) | Text→Image |
 | Topaz CGI | `topaz-enhance-cgi` | [Topaz](Provider-Topaz) | Image→Image |
@@ -82,25 +73,27 @@ All **176 models** from **30 providers**. Every model works from both the [CLI Q
 | Topaz Redefine | `topaz-enhance-redefine` | [Topaz](Provider-Topaz) | Image→Image |
 | Topaz Standard | `topaz-enhance-standard-v2` | [Topaz](Provider-Topaz) | Image→Image |
 | Topaz Text | `topaz-enhance-text-refine` | [Topaz](Provider-Topaz) | Image→Image |
-| Wan 2.6 Image | `wan-2.6-image` | [Wan (Alibaba)](Provider-Wan) | Text→Image |
 
-## Video (78)
+## Video (74)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
 | ByteDance OmniHuman | `bytedance-omnihuman-v1.5` | [ByteDance](Provider-Bytedance) | Image→Video |
 | ByteDance Upscaler | `bytedance-video-upscaler` | [ByteDance](Provider-Bytedance) | Video→Video |
 | Creatify Aurora HD | `creatify-aurora` | [Creatify](Provider-Creatify) | Image→Video |
+| Gemini Omni | `gemini-omni-flash-preview` | [Google](Provider-Google) | Text→Video |
 | Veo 3.1 | `veo-3.1` | [Google](Provider-Google) | Text→Video |
 | Veo 3.1 Fast | `veo-3.1-fast` | [Google](Provider-Google) | Text→Video |
 | Veo 3.1 Lite | `veo-3.1-lite` | [Google](Provider-Google) | Text→Video |
-| Grok | `grok-imagine-video` | [Grok (xAI)](Provider-Grok) | Text→Video |
 | Grok Edit Video | `grok-edit-video` | [Grok (xAI)](Provider-Grok) | Video→Video |
 | Grok Extend Video | `grok-extend-video` | [Grok (xAI)](Provider-Grok) | Video→Video |
+| Grok Imagine 1.0 | `grok-imagine-video` | [Grok (xAI)](Provider-Grok) | Text→Video |
 | Grok Imagine 1.5 | `grok-imagine-video-1.5` | [Grok (xAI)](Provider-Grok) | Image→Video |
 | Happy Horse 1.0 | `happyhorse-1.0-t2v` | [Happy Horse](Provider-Happyhorse) | Text→Video |
 | Happy Horse 1.0 Ref-to-Video | `happyhorse-1.0-r2v` | [Happy Horse](Provider-Happyhorse) | Image→Video |
 | Happy Horse 1.0 Video Edit | `happyhorse-1.0-video-edit` | [Happy Horse](Provider-Happyhorse) | Video→Video |
+| Happy Horse 1.1 | `happyhorse-1.5-t2v` | [Happy Horse](Provider-Happyhorse) | Text→Video |
+| Happy Horse 1.1 Ref-to-Video | `happyhorse-1.5-r2v` | [Happy Horse](Provider-Happyhorse) | Image→Video |
 | HeyGen Talking Photo | `heygen-talking-photo` | [HeyGen](Provider-Heygen) | Image→Video |
 | Kling Avatar | `kling-avatar` | [Kling](Provider-Kling) | Image→Video |
 | Kling Motion Control 2.6 | `kling-motion-control` | [Kling](Provider-Kling) | Image→Video |
@@ -116,9 +109,6 @@ All **176 models** from **30 providers**. Every model works from both the [CLI Q
 | LTX 2.3 Fast | `ltx-v2.3-fast` | [LTX (Lightricks)](Provider-Ltx) | Text→Video |
 | LTX 2.3 Pro | `ltx-v2.3-pro` | [LTX (Lightricks)](Provider-Ltx) | Text→Video |
 | LTX 2.3 Retake | `ltx-v2.3-retake` | [LTX (Lightricks)](Provider-Ltx) | Video→Video |
-| LTX Fast | `ltx-v2-fast` | [LTX (Lightricks)](Provider-Ltx) | Text→Video |
-| LTX Pro | `ltx-pro-t2v` | [LTX (Lightricks)](Provider-Ltx) | Text→Video |
-| LTX Retake | `ltx-v2-retake` | [LTX (Lightricks)](Provider-Ltx) | Video→Video |
 | Luma Flash 2 | `luma-ray-flash-2` | [Luma](Provider-Luma) | Image→Video |
 | Luma Flash 2 Reframe | `luma-ray-flash-2-reframe-video` | [Luma](Provider-Luma) | Video→Video |
 | Luma Ray 2 | `luma-ray-2` | [Luma](Provider-Luma) | Text→Video |
@@ -143,31 +133,27 @@ All **176 models** from **30 providers**. Every model works from both the [CLI Q
 | PixVerse V6 | `pixverse-v6` | [PixVerse](Provider-Pixverse) | Text→Video |
 | PixVerse V6 Fusion | `pixverse-v6-fusion` | [PixVerse](Provider-Pixverse) | Image→Video |
 | PixVerse V6 Image | `pixverse-v6-image` | [PixVerse](Provider-Pixverse) | Image→Video |
-| Runway Aleph | `runway-gen4-aleph` | [Runway](Provider-Runway) | Video→Video |
 | Runway Aleph 2 | `runway-aleph2` | [Runway](Provider-Runway) | Video→Video |
 | Runway Avatar | `runway-avatar-video` | [Runway](Provider-Runway) | Text→Video |
 | Runway Gen 4.5 | `runway-gen4.5` | [Runway](Provider-Runway) | Text→Video |
-| Runway Gen-3 Alpha Turbo | `runway-gen3a-turbo` | [Runway](Provider-Runway) | Image→Video |
-| Runway Gen4 Ref | `runway-gen4-ref` | [Runway](Provider-Runway) | Image→Video |
-| Seedance 1.5 Pro | `seedance-1.5-pro` | [Seedance](Provider-Seedance) | Text→Video |
 | Seedance 2.0 | `seedance-2.0` | [Seedance](Provider-Seedance) | Text→Video |
 | Seedance 2.0 Fast | `seedance-2.0-fast` | [Seedance](Provider-Seedance) | Text→Video |
 | Seedance 2.0 Fast Video Edit | `seedance-2.0-fast-video-edit` | [Seedance](Provider-Seedance) | Video→Video |
 | Seedance 2.0 Fast Video Extend | `seedance-2.0-fast-video-extend` | [Seedance](Provider-Seedance) | Video→Video |
+| Seedance 2.0 Mini | `seedance-2.0-mini` | [Seedance](Provider-Seedance) | Text→Video |
+| Seedance 2.0 Mini Video Edit | `seedance-2.0-mini-video-edit` | [Seedance](Provider-Seedance) | Video→Video |
+| Seedance 2.0 Mini Video Extend | `seedance-2.0-mini-video-extend` | [Seedance](Provider-Seedance) | Video→Video |
 | Seedance 2.0 Video Edit | `seedance-2.0-video-edit` | [Seedance](Provider-Seedance) | Video→Video |
 | Seedance 2.0 Video Extend | `seedance-2.0-video-extend` | [Seedance](Provider-Seedance) | Video→Video |
-| Seedance I2V | `seedance-i2v` | [Seedance](Provider-Seedance) | Image→Video |
 | VEED Fabric 1.0 | `veed-fabric-v1` | [VEED](Provider-Veed) | Image→Video |
 | VEED Fabric 1.0 Fast | `veed-fabric-v1-fast` | [VEED](Provider-Veed) | Image→Video |
 | Videography | `picsart-videography` | [Videography](Provider-Videography) | Image→Video |
-| Wan 2.6 | `wan-2.6-t2v` | [Wan (Alibaba)](Provider-Wan) | Text→Video |
-| Wan 2.6 Ref-to-Video | `wan-2.6-r2v` | [Wan (Alibaba)](Provider-Wan) | Video→Video |
 | Wan 2.7 | `wan-2.7-t2v` | [Wan (Alibaba)](Provider-Wan) | Text→Video |
 | Wan 2.7 Image-to-Video | `wan-2.7-i2v` | [Wan (Alibaba)](Provider-Wan) | Image→Video |
 | Wan 2.7 Ref-to-Video | `wan-2.7-r2v` | [Wan (Alibaba)](Provider-Wan) | Video→Video |
 | Wan 2.7 Video Edit | `wan-2.7-video-edit` | [Wan (Alibaba)](Provider-Wan) | Video→Video |
 
-## Audio (21)
+## Audio (19)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -190,5 +176,13 @@ All **176 models** from **30 providers**. Every model works from both the [CLI Q
 | Kling T2A | `kling-t2a` | [Kling](Provider-Kling) | t2a |
 | Kling V2A | `kling-v2a` | [Kling](Provider-Kling) | v2a |
 | MiniMax Music v2 | `minimax-music-v2` | [MiniMax](Provider-Minimax) | Music |
-| OpenAI TTS-1 | `openai-tts-1` | [OpenAI](Provider-Openai) | Text→Speech |
-| OpenAI TTS-1 HD | `openai-tts-1-hd` | [OpenAI](Provider-Openai) | Text→Speech |
+
+## Text & Analysis (5)
+
+| Model | id | Provider | Type |
+|---|---|---|---|
+| Claude Haiku 4.5 | `claude-haiku-4-5` | [Anthropic](Provider-Anthropic) | Image→Text |
+| Claude Opus 4.8 | `claude-opus-4-8` | [Anthropic](Provider-Anthropic) | Image→Text |
+| Claude Sonnet 4.6 | `claude-sonnet-4-6` | [Anthropic](Provider-Anthropic) | Image→Text |
+| Gemini 3 Pro | `gemini-3-pro` | [Google](Provider-Google) | Video→Text |
+| GPT-5.5 | `gpt-5.5` | [OpenAI](Provider-Openai) | Image→Text |
