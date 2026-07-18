@@ -1,8 +1,8 @@
 # Model Catalog
 
-All **165 models** from **31 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
+All **169 models** from **31 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
 
-## Image (67)
+## Image (70)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -16,6 +16,7 @@ All **165 models** from **31 providers**. Every model works from both the [CLI Q
 | Imagen 4.0 Ultra | `imagen-4.0-ultra` | [Google](Provider-Google) | Text→Image |
 | Nano Banana | `gemini-2.5-flash-image` | [Google](Provider-Google) | Text→Image |
 | Nano Banana 2 | `gemini-3.1-flash-image` | [Google](Provider-Google) | Text→Image |
+| Nano Banana 2 Lite | `gemini-3.1-flash-lite-image` | [Google](Provider-Google) | Text→Image |
 | Nano Banana Pro | `gemini-3-pro-image` | [Google](Provider-Google) | Text→Image |
 | Grok Imagine | `grok-imagine-image` | [Grok (xAI)](Provider-Grok) | Text→Image |
 | Grok Imagine Quality | `grok-imagine-image-quality` | [Grok (xAI)](Provider-Grok) | Text→Image |
@@ -32,6 +33,7 @@ All **165 models** from **31 providers**. Every model works from both the [CLI Q
 | GPT Image 2 | `gpt-image-2` | [OpenAI](Provider-Openai) | Text→Image |
 | Enhance | `picsart-enhance` | [Picsart](Provider-Picsart) | Image→Image |
 | Flux 2 Klein 4B | `picsart-flux-2-klein` | [Picsart](Provider-Picsart) | Text→Image |
+| Picsart Angle Change | `picsart-qwen-image-edit-angle` | [Picsart](Provider-Picsart) | Image→Image |
 | Picsart Change Background | `picsart-change-bg` | [Picsart](Provider-Picsart) | Image→Image |
 | Picsart Image Edit | `picsart-qwen-image-edit` | [Picsart](Provider-Picsart) | Image→Image |
 | Picsart Makeup | `picsart-qwen-makeup` | [Picsart](Provider-Picsart) | Image→Image |
@@ -64,6 +66,7 @@ All **165 models** from **31 providers**. Every model works from both the [CLI Q
 | Runway Gen4 Ref | `runway-gen4-ref` | [Runway](Provider-Runway) | Image→Image |
 | Seedream 4.5 | `seedream-4.5` | [Seedream](Provider-Seedream) | Text→Image |
 | Seedream 5.0 Lite | `seedream-5.0-lite` | [Seedream](Provider-Seedream) | Text→Image |
+| Seedream 5.0 Pro | `seedream-5.0-pro` | [Seedream](Provider-Seedream) | Text→Image |
 | Topaz CGI | `topaz-enhance-cgi` | [Topaz](Provider-Topaz) | Image→Image |
 | Topaz HD Upscale | `topaz-upscale-image` | [Topaz](Provider-Topaz) | Image→Image |
 | Topaz Hi-Fi | `topaz-enhance-high-fidelity-v2` | [Topaz](Provider-Topaz) | Image→Image |
@@ -92,8 +95,8 @@ All **165 models** from **31 providers**. Every model works from both the [CLI Q
 | Happy Horse 1.0 | `happyhorse-1.0-t2v` | [Happy Horse](Provider-Happyhorse) | Text→Video |
 | Happy Horse 1.0 Ref-to-Video | `happyhorse-1.0-r2v` | [Happy Horse](Provider-Happyhorse) | Image→Video |
 | Happy Horse 1.0 Video Edit | `happyhorse-1.0-video-edit` | [Happy Horse](Provider-Happyhorse) | Video→Video |
-| Happy Horse 1.1 | `happyhorse-1.5-t2v` | [Happy Horse](Provider-Happyhorse) | Text→Video |
-| Happy Horse 1.1 Ref-to-Video | `happyhorse-1.5-r2v` | [Happy Horse](Provider-Happyhorse) | Image→Video |
+| Happy Horse 1.1 | `happyhorse-1.1-t2v` | [Happy Horse](Provider-Happyhorse) | Text→Video |
+| Happy Horse 1.1 Ref-to-Video | `happyhorse-1.1-r2v` | [Happy Horse](Provider-Happyhorse) | Image→Video |
 | HeyGen Talking Photo | `heygen-talking-photo` | [HeyGen](Provider-Heygen) | Image→Video |
 | Kling Avatar | `kling-avatar` | [Kling](Provider-Kling) | Image→Video |
 | Kling Motion Control 2.6 | `kling-motion-control` | [Kling](Provider-Kling) | Image→Video |
@@ -153,7 +156,7 @@ All **165 models** from **31 providers**. Every model works from both the [CLI Q
 | Wan 2.7 Ref-to-Video | `wan-2.7-r2v` | [Wan (Alibaba)](Provider-Wan) | Video→Video |
 | Wan 2.7 Video Edit | `wan-2.7-video-edit` | [Wan (Alibaba)](Provider-Wan) | Video→Video |
 
-## Audio (19)
+## Audio (20)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -167,6 +170,7 @@ All **165 models** from **31 providers**. Every model works from both the [CLI Q
 | Eleven Voice Design v3 | `eleven-voice-design-v3` | [ElevenLabs](Provider-Elevenlabs) | Text→Speech |
 | Eleven Voice Previews | `eleven-voice-create` | [ElevenLabs](Provider-Elevenlabs) | Text→Speech |
 | Eleven v3 | `eleven-v3` | [ElevenLabs](Provider-Elevenlabs) | Text→Speech |
+| ElevenLabs Music v2 | `elevenlabs-music-v2` | [ElevenLabs](Provider-Elevenlabs) | Music |
 | ElevenLabs SFX v2 | `elevenlabs-sfx` | [ElevenLabs](Provider-Elevenlabs) | Sound FX |
 | Gemini 2.5 Flash TTS | `gemini-2.5-flash-tts` | [Google](Provider-Google) | Text→Speech |
 | Gemini 2.5 Pro TTS | `gemini-2.5-pro-tts` | [Google](Provider-Google) | Text→Speech |
