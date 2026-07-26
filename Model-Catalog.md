@@ -1,8 +1,8 @@
 # Model Catalog
 
-All **169 models** from **31 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
+All **162 models** from **31 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
 
-## Image (70)
+## Image (62)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -67,17 +67,9 @@ All **169 models** from **31 providers**. Every model works from both the [CLI Q
 | Seedream 4.5 | `seedream-4.5` | [Seedream](Provider-Seedream) | Text→Image |
 | Seedream 5.0 Lite | `seedream-5.0-lite` | [Seedream](Provider-Seedream) | Text→Image |
 | Seedream 5.0 Pro | `seedream-5.0-pro` | [Seedream](Provider-Seedream) | Text→Image |
-| Topaz CGI | `topaz-enhance-cgi` | [Topaz](Provider-Topaz) | Image→Image |
-| Topaz HD Upscale | `topaz-upscale-image` | [Topaz](Provider-Topaz) | Image→Image |
-| Topaz Hi-Fi | `topaz-enhance-high-fidelity-v2` | [Topaz](Provider-Topaz) | Image→Image |
-| Topaz Low Res | `topaz-enhance-low-res-v2` | [Topaz](Provider-Topaz) | Image→Image |
-| Topaz Recovery | `topaz-enhance-recovery` | [Topaz](Provider-Topaz) | Image→Image |
-| Topaz Recovery V2 | `topaz-enhance-recovery-v2` | [Topaz](Provider-Topaz) | Image→Image |
-| Topaz Redefine | `topaz-enhance-redefine` | [Topaz](Provider-Topaz) | Image→Image |
-| Topaz Standard | `topaz-enhance-standard-v2` | [Topaz](Provider-Topaz) | Image→Image |
-| Topaz Text | `topaz-enhance-text-refine` | [Topaz](Provider-Topaz) | Image→Image |
+| Topaz Image Upscale | `topaz-upscale-image` | [Topaz](Provider-Topaz) | Image→Image |
 
-## Video (74)
+## Video (75)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -148,6 +140,7 @@ All **169 models** from **31 providers**. Every model works from both the [CLI Q
 | Seedance 2.0 Mini Video Extend | `seedance-2.0-mini-video-extend` | [Seedance](Provider-Seedance) | Video→Video |
 | Seedance 2.0 Video Edit | `seedance-2.0-video-edit` | [Seedance](Provider-Seedance) | Video→Video |
 | Seedance 2.0 Video Extend | `seedance-2.0-video-extend` | [Seedance](Provider-Seedance) | Video→Video |
+| Topaz Video Upscale | `topaz-upscale-video` | [Topaz](Provider-Topaz) | Video→Video |
 | VEED Fabric 1.0 | `veed-fabric-v1` | [VEED](Provider-Veed) | Image→Video |
 | VEED Fabric 1.0 Fast | `veed-fabric-v1-fast` | [VEED](Provider-Veed) | Image→Video |
 | Videography | `picsart-videography` | [Videography](Provider-Videography) | Image→Video |

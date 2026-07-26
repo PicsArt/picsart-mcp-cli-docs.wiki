@@ -1,6 +1,6 @@
 # Model Reference
 
-The full Picsart AI Playground catalog: **169 models** from **31 providers**, across image, video, audio, and text. Every model is usable from both the [gen-ai CLI](CLI-Quickstart) and the [MCP server](MCP-Quickstart) with the same id.
+The full Picsart AI Playground catalog: **162 models** from **31 providers**, across image, video, audio, and text. Every model is usable from both the [gen-ai CLI](CLI-Quickstart) and the [MCP server](MCP-Quickstart) with the same id.
 
 <div class="reference-cta">
 
@@ -12,9 +12,9 @@ The full Picsart AI Playground catalog: **169 models** from **31 providers**, ac
 
 | Mode | Models | Browse |
 |---|---|---|
-| 🖼️ Image | 67 | [Image generation](Image-Generation) |
-| 🎬 Video | 74 | [Video generation](Video-Generation) |
-| 🔊 Audio | 19 | [Audio generation](Audio-Generation) |
+| 🖼️ Image | 62 | [Image generation](Image-Generation) |
+| 🎬 Video | 75 | [Video generation](Video-Generation) |
+| 🔊 Audio | 20 | [Audio generation](Audio-Generation) |
 | 📝 Text | 5 | [Text & analysis](Text-And-Analysis) |
 
 ## Providers
@@ -42,3 +42,7 @@ gen-ai models --provider kling
 ```json
 { "name": "picsart_list_models", "arguments": { "provider": "kling" } }
 ```
+
+SDK 3.19.0 also records a release tier for each model. Production and
+general-availability models are visible by default; preview models may appear
+on staging and development surfaces before they reach production.

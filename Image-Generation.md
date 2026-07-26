@@ -1,6 +1,6 @@
 # Image generation
 
-**70 image models** spanning text-to-image, image editing, inpainting, style transfer, background tools, upscaling, and vector/SVG output.
+**62 image models** spanning text-to-image, image editing, inpainting, style transfer, background tools, upscaling, and vector/SVG output.
 
 ## Quick start
 
@@ -28,7 +28,7 @@ gen-ai generate -m flux-2-pro -p "studio shot of a ceramic cup, soft light" --ar
 | [Hunyuan](Provider-Hunyuan) | Hunyuan V3 | — |
 | [Reve](Provider-Reve) | Reve | — |
 | [Picsart](Provider-Picsart) | SANA-Sprint, Image Edit, Makeup, Change/Remove BG, Enhance | Picsart-native editing tools |
-| [Topaz](Provider-Topaz) | Upscale + Enhance family (9) | Upscaling & restoration |
+| [Topaz](Provider-Topaz) | Image Upscale | Configurable upscaling & restoration |
 
 ## Editing shortcuts
 

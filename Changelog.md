@@ -2,6 +2,16 @@
 
 Notable changes to the Picsart model catalog and these docs. Newest first. The catalog is served by `@picsart/ai-sdk`; the same models are reachable from the [CLI](CLI-Quickstart), the [MCP server](MCP-Quickstart), and [Skills](Skills).
 
+## 2026-07-21
+
+**Catalog refresh — now 162 models across 31 providers** (`@picsart/ai-sdk` 3.19.0).
+
+- **Topaz Video Upscale** — new `topaz-upscale-video` video-to-video model with Proteus, Artemis, Nyx, Gaia, and Starlight enhancement engines. See [Topaz](Provider-Topaz).
+- **Topaz image consolidation** — eight preset-specific image IDs were consolidated into `topaz-upscale-image`, which now selects Standard, Hi-Fi, CGI, Text Refine, Redefine, Recovery, or Wonder behavior through one model surface. Saved commands using `topaz-enhance-*` IDs should migrate to `topaz-upscale-image`.
+- **Release-tier discovery** — every SDK model now carries a release tier. Production and general-availability models remain visible by default; preview models can be surfaced on staging and development environments without maintaining a separate model-ID list.
+
+---
+
 ## 2026-07-17
 
 **Catalog refresh — now 169 models across 31 providers** (`@picsart/ai-sdk` 3.17.0).
