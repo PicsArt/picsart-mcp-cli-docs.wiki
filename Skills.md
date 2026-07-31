@@ -14,7 +14,7 @@ A skill is the **knowledge layer**; the [gen-ai CLI](CLI-Quickstart) is the **en
 
 ## The `gen-ai-use` skill
 
-The flagship skill, **`gen-ai-use`**, gives an agent access to all **162 models** across image, video, and audio generation. It works with Claude Code, Cursor, and Windsurf.
+The flagship skill, **`gen-ai-use`**, gives an agent access to all **168 models** across image, video, and audio generation. It works with Claude Code, Cursor, and Windsurf.
 
 Once added, you drive it conversationally:
 

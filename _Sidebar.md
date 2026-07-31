@@ -55,6 +55,7 @@
 - [Recraft](Provider-Recraft)
 - [Reve](Provider-Reve)
 - [Runway](Provider-Runway)
+- [Seed Audio](Provider-Seedaudio)
 - [Seedance](Provider-Seedance)
 - [Seedream](Provider-Seedream)
 - [Topaz](Provider-Topaz)

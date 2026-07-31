@@ -1,6 +1,6 @@
 # Video generation
 
-**75 video models** across text-to-video, image-to-video, video-to-video editing, and clip extension.
+**76 video models** across text-to-video, image-to-video, video-to-video editing, and clip extension.
 
 ## Quick start
 
@@ -35,7 +35,7 @@ gen-ai generate -m kling-motion-control-v3 -p "slow push in" -i ./portrait.jpg
 | [Kling](Provider-Kling) | Kling V3, Video O1, Motion Control, Avatar, Effects | High-motion; motion control from a still |
 | [Wan](Provider-Wan) | Wan 2.7 (t2v/i2v/r2v/edit) | Versatile, crisp detail |
 | [Runway](Provider-Runway) | Gen 4.5, Aleph, Gen4 Ref, Avatar | Editing & reference workflows |
-| [MiniMax](Provider-Minimax) | Hailuo 2.3 (+ Pro/Fast) | Fast, expressive motion |
+| [MiniMax](Provider-Minimax) | Hailuo 03, Hailuo 2.3 (+ Pro/Fast) | Up to 2K; multimodal references |
 | [LTX](Provider-Ltx) | LTX 2.3 Pro/Fast, A2V, Extend, Retake | Audio-to-video & re-takes |
 | [Luma](Provider-Luma) | Ray 2, Flash 2, Reframe | Reframing & fast generation |
 | [Pika](Provider-Pika) | Pika 2.2, Scenes, Frames | Scene & keyframe control |

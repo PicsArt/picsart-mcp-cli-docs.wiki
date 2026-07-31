@@ -1,8 +1,8 @@
 # Model Catalog
 
-All **162 models** from **31 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
+All **168 models** from **32 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
 
-## Image (62)
+## Image (63)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -23,6 +23,7 @@ All **162 models** from **31 providers**. Every model works from both the [CLI Q
 | Hunyuan V3 | `hunyuan-v3` | [Hunyuan](Provider-Hunyuan) | Text→Image |
 | Ideogram 4.0 | `ideogram-v4` | [Ideogram](Provider-Ideogram) | Text→Image |
 | Ideogram Character | `ideogram-character` | [Ideogram](Provider-Ideogram) | Image→Image |
+| Ideogram P-Image | `ideogram-p-image` | [Ideogram](Provider-Ideogram) | Text→Image |
 | Ideogram v3 | `ideogram-v3` | [Ideogram](Provider-Ideogram) | Text→Image |
 | Kling 3.0 Image | `kling-3.0-image` | [Kling](Provider-Kling) | Text→Image |
 | Kling O1 Image | `kling-o1-image` | [Kling](Provider-Kling) | Text→Image |
@@ -69,7 +70,7 @@ All **162 models** from **31 providers**. Every model works from both the [CLI Q
 | Seedream 5.0 Pro | `seedream-5.0-pro` | [Seedream](Provider-Seedream) | Text→Image |
 | Topaz Image Upscale | `topaz-upscale-image` | [Topaz](Provider-Topaz) | Image→Image |
 
-## Video (75)
+## Video (76)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -111,6 +112,7 @@ All **162 models** from **31 providers**. Every model works from both the [CLI Q
 | Luma Ray 3.2 | `luma-ray-3.2` | [Luma](Provider-Luma) | Text→Video |
 | Luma Ray 3.2 Edit | `luma-ray-3.2-edit` | [Luma](Provider-Luma) | Video→Video |
 | Luma Ray 3.2 Reframe | `luma-ray-3.2-reframe-video` | [Luma](Provider-Luma) | Video→Video |
+| Hailuo 03 | `hailuo-03` | [MiniMax](Provider-Minimax) | Text→Video |
 | Hailuo 2.3 | `hailuo-2.3` | [MiniMax](Provider-Minimax) | Text→Video |
 | Hailuo 2.3 Fast | `hailuo-2.3-fast` | [MiniMax](Provider-Minimax) | Image→Video |
 | Hailuo 2.3 Fast Pro | `hailuo-2.3-fast-pro` | [MiniMax](Provider-Minimax) | Image→Video |
@@ -149,7 +151,7 @@ All **162 models** from **31 providers**. Every model works from both the [CLI Q
 | Wan 2.7 Ref-to-Video | `wan-2.7-r2v` | [Wan (Alibaba)](Provider-Wan) | Video→Video |
 | Wan 2.7 Video Edit | `wan-2.7-video-edit` | [Wan (Alibaba)](Provider-Wan) | Video→Video |
 
-## Audio (20)
+## Audio (22)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -173,8 +175,10 @@ All **162 models** from **31 providers**. Every model works from both the [CLI Q
 | Kling T2A | `kling-t2a` | [Kling](Provider-Kling) | t2a |
 | Kling V2A | `kling-v2a` | [Kling](Provider-Kling) | v2a |
 | MiniMax Music v2 | `minimax-music-v2` | [MiniMax](Provider-Minimax) | Music |
+| Seed Audio | `seed-audio-1.0` | [Seed Audio](Provider-Seedaudio) | Text→Speech |
+| Seed Audio Multilingual | `seed-audio-1.0-multilingual` | [Seed Audio](Provider-Seedaudio) | Text→Speech |
 
-## Text & Analysis (5)
+## Text & Analysis (7)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -182,4 +186,6 @@ All **162 models** from **31 providers**. Every model works from both the [CLI Q
 | Claude Opus 4.8 | `claude-opus-4-8` | [Anthropic](Provider-Anthropic) | Image→Text |
 | Claude Sonnet 4.6 | `claude-sonnet-4-6` | [Anthropic](Provider-Anthropic) | Image→Text |
 | Gemini 3 Pro | `gemini-3-pro` | [Google](Provider-Google) | Video→Text |
+| Gemini 3.5 Flash Lite | `gemini-3.5-flash-lite` | [Google](Provider-Google) | Image→Text |
+| Gemini 3.6 Flash | `gemini-3.6-flash` | [Google](Provider-Google) | Image→Text |
 | GPT-5.5 | `gpt-5.5` | [OpenAI](Provider-Openai) | Image→Text |

@@ -4,10 +4,21 @@ Notable changes to the Picsart model catalog and these docs. Newest first. The c
 
 ## 2026-07-31
 
-**Catalog refresh — now 162 models across 31 providers** (`@picsart/ai-sdk` 3.19.0):
+**AI Playground · July 31 Release** — catalog refreshed to **168 production models across 32 providers** (`@picsart/ai-sdk` 3.30.0).
 
-- **Topaz Video Upscale** — new `topaz-upscale-video` model with Proteus, Artemis, Nyx, Gaia, and Starlight enhancement families.
-- **Topaz image catalog consolidated** — eight legacy image-enhancement IDs are now presets selected with `--model` on `topaz-upscale-image`, including Standard, Low Resolution, High Fidelity, CGI, Text Refine, Redefine, Recovery, and Wonder.
+### New
+
+- **Hailuo 03** — MiniMax text-to-video and image-to-video with start/end frames, multimodal references, 5–15 second clips, and output up to 2K. See [MiniMax](Provider-Minimax).
+- **Video Enhance** — ByteDance video enhancement can denoise, color-correct, super-resolve existing footage up to 8K, and convert frame rate. The SDK definition is gated until its worker rollout completes.
+- **Ideogram P-Image** — out of preview and generally available, with four speed/quality tiers and output up to 2K. See [Ideogram](Provider-Ideogram).
+- **HEIC support** — iPhone and Windows HEIC/HEIF photos now upload with automatic conversion.
+- **Catalog additions** — Seed Audio and Seed Audio Multilingual add named voices and voice cloning, while Gemini 3.6 Flash and Gemini 3.5 Flash Lite expand text/image analysis. See [Seed Audio](Provider-Seedaudio) and [Google](Provider-Google).
+
+### Improvements
+
+- **Empty boards** — redesigned with a card-stack hero and a responsive “Need a spark?” inspiration strip.
+- **Explore** — the Picsart Effects strip now serves the creator and business catalog: about 950 presets across 16 categories.
+- **Topaz catalog** — Topaz Video Upscale is available with Proteus, Artemis, Nyx, Gaia, and Starlight enhancement families; eight legacy image-enhancement IDs are consolidated as presets on `topaz-upscale-image`.
 
 ---
 

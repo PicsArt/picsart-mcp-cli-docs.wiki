@@ -1,6 +1,6 @@
 # Image generation
 
-**62 image models** spanning text-to-image, image editing, inpainting, style transfer, background tools, upscaling, and vector/SVG output.
+**63 image models** spanning text-to-image, image editing, inpainting, style transfer, background tools, upscaling, and vector/SVG output.
 
 ## Quick start
 
@@ -21,7 +21,7 @@ gen-ai generate -m flux-2-pro -p "studio shot of a ceramic cup, soft light" --ar
 | [Flux](Provider-Flux) | Flux 2 Pro / Max / Flex, Flux Kontext | Crisp, controllable; reference-guided editing |
 | [OpenAI](Provider-Openai) | GPT Image 2, GPT Image 1.5 | Strong text rendering & instruction following |
 | [Recraft](Provider-Recraft) | Recraft V4.1 family (20) | True vector / SVG output |
-| [Ideogram](Provider-Ideogram) | Ideogram v3, Character | Best-in-class typography |
+| [Ideogram](Provider-Ideogram) | P-Image, Ideogram 4.0, v3, Character | Best-in-class typography |
 | [Seedream](Provider-Seedream) | Seedream 5.0 Lite, 4.5 | High-detail photoreal |
 | [Qwen](Provider-Qwen) | Qwen 2 / Pro, Edit Plus | Generation + editing |
 | [Luma](Provider-Luma) | UNI-1, UNI-1 Max | Fast creative generation |
