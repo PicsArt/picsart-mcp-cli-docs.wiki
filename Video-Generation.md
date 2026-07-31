@@ -23,7 +23,7 @@ gen-ai generate -m kling-motion-control-v3 -p "slow push in" -i ./portrait.jpg
 |---|---|---|
 | `t2v` text→video | `gen-ai generate` | Seedance 2.0, Kling V3, Sora 2 / Pro, Veo 3.1, Wan 2.7, Hailuo 2.3, LTX, Pika, Luma Ray 2 |
 | `i2v` image→video | `gen-ai generate -i` | Kling Motion Control, Wan 2.7 I2V, Runway Gen4 Ref, Pika Scenes, VEED Fabric, HeyGen, Creatify |
-| `v2v` video→video | `gen-ai generate --video` / `gen-ai extend` | Seedance Video Edit/Extend, Wan Video Edit, Runway Aleph, Grok Edit/Extend, LTX Extend/Retake, Sora 2 Extend, Topaz Video Upscale |
+| `v2v` video→video | `gen-ai generate --video` / `gen-ai extend` | Seedance Video Edit/Extend, Wan Video Edit, Runway Aleph, Grok Edit/Extend, LTX Extend/Retake, Sora 2 Extend |
 
 ## Providers
 
@@ -40,7 +40,6 @@ gen-ai generate -m kling-motion-control-v3 -p "slow push in" -i ./portrait.jpg
 | [Luma](Provider-Luma) | Ray 2, Flash 2, Reframe | Reframing & fast generation |
 | [Pika](Provider-Pika) | Pika 2.2, Scenes, Frames | Scene & keyframe control |
 | [Grok](Provider-Grok) | Imagine Video, Edit, Extend | — |
-| [Topaz](Provider-Topaz) | Video Upscale | Proteus, Artemis, Nyx, Gaia, and Starlight enhancement |
 | [VEED](Provider-Veed) · [HeyGen](Provider-Heygen) · [Creatify](Provider-Creatify) | Fabric, Talking Photo, Aurora | Avatar / talking-photo |
 | [ByteDance](Provider-Bytedance) · [OVI](Provider-Ovi) · [Videography](Provider-Videography) · [HappyHorse](Provider-Happyhorse) | Upscaler, OmniHuman, OVI, Videography, Happy Horse | Specialized |
 

@@ -4,7 +4,7 @@
 
 **Vendor:** [Google AI for Developers](https://ai.google.dev/) · [Vertex AI](https://cloud.google.com/vertex-ai) · **Official API docs:** [Image](https://ai.google.dev/gemini-api/docs/image-generation) · [Video (Veo)](https://ai.google.dev/gemini-api/docs/video) · [Music (Lyria)](https://cloud.google.com/vertex-ai/generative-ai/docs/music/generate-music)
 
-Google contributes across all three modes: the **Veo** video family, the **Nano Banana** (Gemini Image) family, **Gemini TTS**, and **Lyria** music.
+Google contributes across all four modes: the **Veo** video family, the **Nano Banana** (Gemini Image) family, **Gemini TTS**, **Lyria** music, and **Gemini 3 Pro** text analysis.
 
 ## Models
 

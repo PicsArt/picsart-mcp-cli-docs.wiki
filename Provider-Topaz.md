@@ -4,9 +4,7 @@
 
 **Vendor:** [Topaz Labs](https://docs.topazlabs.com) · **Official API docs:** [developer.topazlabs.com](https://developer.topazlabs.com)
 
-Topaz Labs provides AI upscaling and restoration for images and video. SDK
-3.19.0 consolidates the previous preset-specific image IDs into one configurable
-image model and adds a matching video model.
+Topaz Labs provides AI image and video enhancement. `topaz-upscale-image` exposes selectable presets for low-resolution photos, CGI/3D renders, high-fidelity preservation, text/graphics, and generative recovery. `topaz-upscale-video` offers the Proteus, Artemis, Nyx, Gaia, and Starlight model families for video sources.
 
 ## Models
 
@@ -18,17 +16,11 @@ image model and adds a matching video model.
 ## CLI
 
 ```bash
-# upscale and restore an image (Standard V2 engine by default)
-gen-ai generate -m topaz-upscale-image -i ./portrait.jpg
+# upscale a low-resolution photo
+gen-ai generate -m topaz-upscale-image -i ./old-scan.jpg --model "Low Resolution V2"
 
-# upscale and restore a video (Proteus engine by default)
-gen-ai generate -m topaz-upscale-video --video ./clip.mp4
-```
-
-The task-shaped image command also routes to Topaz upscaling:
-
-```bash
-gen-ai upscale ./portrait.jpg
+# upscale a video with the Proteus model
+gen-ai generate -m topaz-upscale-video --video ./clip.mp4 --model Proteus
 ```
 
 ## MCP
@@ -41,16 +33,7 @@ gen-ai upscale ./portrait.jpg
   } }
 ```
 
-```json
-{ "name": "picsart_generate",
-  "arguments": {
-    "model": "topaz-upscale-video",
-    "videoUrl": "https://example.com/clip.mp4"
-  } }
-```
-
-The task-shaped `picsart_enhance` tool also routes image enhancement to
-Topaz:
+The task-shaped `picsart_enhance` tool also routes to Topaz upscaling:
 
 ```json
 { "name": "picsart_enhance",
@@ -61,9 +44,7 @@ Topaz:
 
 ## Parameters
 
-The catalog model is selected with CLI `-m` / MCP `model`. Each Topaz model
-also has an SDK-level enhancement-engine setting named `model`; CLI and MCP use
-its default because that name is reserved for catalog-model selection.
+Full parameter surface for every model, sourced from `gen-ai models info <id> --json`. CLI flags show the primary short form; the canonical `--kebab-case` long form always works too.
 
 ### `topaz-upscale-image` — Topaz Image Upscale
 
@@ -74,7 +55,7 @@ Input type: `i2i`
 | Param | CLI flag | Type | Values |
 |---|---|---|---|
 | `imageUrls` | `-i` | file | **required** image (up to 1) |
-| `model` | SDK setting | enum | `Standard V2` (default), `Standard MAX`, `Low Resolution V2`, `High Fidelity V2`, `CGI`, `Text Refine`, `Redefine`, `Recovery`, `Recovery V2`, `Wonder`, `Wonder 3` |
+| `model` | `--model` | enum | `Standard V2` · `Standard MAX` · `Low Resolution V2` · `High Fidelity V2` · `CGI` · `Text Refine` · `Redefine` · `Recovery` · `Recovery V2` · `Wonder` · `Wonder 3` (default `Standard V2`) |
 
 ### `topaz-upscale-video` — Topaz Video Upscale
 
@@ -85,24 +66,7 @@ Input type: `v2v`
 | Param | CLI flag | Type | Values |
 |---|---|---|---|
 | `videoUrl` | `--video` | file | **required** video |
-| `model` | SDK setting | enum | `Proteus` (default), `Artemis HQ`, `Artemis MQ`, `Artemis LQ`, `Nyx`, `Nyx Fast`, `Nyx XL`, `Nyx HF`, `Gaia HQ`, `Gaia CG`, `Gaia 2`, `Starlight Precise 1`, `Starlight Precise 2`, `Starlight Precise 2.5`, `Starlight HQ`, `Starlight Mini`, `Starlight Sharp`, `Starlight Fast 1`, `Starlight Fast 2` |
-
-## Migrating old image IDs
-
-The following preset IDs are no longer listed in the public catalog:
-
-- `topaz-enhance-standard-v2`
-- `topaz-enhance-low-res-v2`
-- `topaz-enhance-cgi`
-- `topaz-enhance-high-fidelity-v2`
-- `topaz-enhance-text-refine`
-- `topaz-enhance-redefine`
-- `topaz-enhance-recovery`
-- `topaz-enhance-recovery-v2`
-
-Use `topaz-upscale-image` instead. The consolidated model exposes the same
-families as enhancement-engine choices and adds Standard MAX, Wonder, and
-Wonder 3.
+| `model` | `--model` | enum | `Proteus` · `Artemis HQ` · `Artemis MQ` · `Artemis LQ` · `Nyx` · `Nyx Fast` · `Nyx XL` · `Nyx HF` · `Gaia HQ` · `Gaia CG` · `Gaia 2` · `Starlight Precise 1` · `Starlight Precise 2` · `Starlight Precise 2.5` · `Starlight HQ` · `Starlight Mini` · `Starlight Sharp` · `Starlight Fast 1` · `Starlight Fast 2` (default `Proteus`) |
 
 ## Pricing
 
@@ -111,5 +75,4 @@ gen-ai pricing topaz-upscale-image
 gen-ai pricing topaz-upscale-video
 ```
 
-Image upscaling is billed by output megapixels, so cost scales with the output
-resolution. Query live pricing before larger image or video jobs.
+Run `gen-ai pricing` for the selected model and input before generating; image and video upscaling use separate pricing entries.

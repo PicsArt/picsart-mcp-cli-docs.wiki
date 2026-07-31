@@ -10,7 +10,6 @@ The **31 providers** behind Picsart AI Playground. Each page lists its models wi
 | [ElevenLabs](Provider-Elevenlabs) | 11 | audio |
 | [Luma](Provider-Luma) | 9 | image · video |
 | [Seedance](Provider-Seedance) | 9 | video |
-| [Topaz](Provider-Topaz) | 2 | image · video |
 | [Picsart](Provider-Picsart) | 8 | image |
 | [Grok (xAI)](Provider-Grok) | 7 | image · video · audio |
 | [OpenAI](Provider-Openai) | 6 | image · video · text |
@@ -27,6 +26,7 @@ The **31 providers** behind Picsart AI Playground. Each page lists its models wi
 | [Qwen (Alibaba)](Provider-Qwen) | 3 | image |
 | [Seedream](Provider-Seedream) | 3 | image |
 | [ByteDance](Provider-Bytedance) | 2 | video |
+| [Topaz](Provider-Topaz) | 2 | image · video |
 | [VEED](Provider-Veed) | 2 | video |
 | [Async](Provider-Async) | 1 | audio |
 | [Creatify](Provider-Creatify) | 1 | video |

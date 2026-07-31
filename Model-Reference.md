@@ -12,9 +12,9 @@ The full Picsart AI Playground catalog: **162 models** from **31 providers**, ac
 
 | Mode | Models | Browse |
 |---|---|---|
-| 🖼️ Image | 62 | [Image generation](Image-Generation) |
-| 🎬 Video | 75 | [Video generation](Video-Generation) |
-| 🔊 Audio | 20 | [Audio generation](Audio-Generation) |
+| 🖼️ Image | 67 | [Image generation](Image-Generation) |
+| 🎬 Video | 74 | [Video generation](Video-Generation) |
+| 🔊 Audio | 19 | [Audio generation](Audio-Generation) |
 | 📝 Text | 5 | [Text & analysis](Text-And-Analysis) |
 
 ## Providers
@@ -42,7 +42,3 @@ gen-ai models --provider kling
 ```json
 { "name": "picsart_list_models", "arguments": { "provider": "kling" } }
 ```
-
-SDK 3.19.0 also records a release tier for each model. Production and
-general-availability models are visible by default; preview models may appear
-on staging and development surfaces before they reach production.
