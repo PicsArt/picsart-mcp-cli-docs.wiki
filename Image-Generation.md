@@ -1,6 +1,6 @@
 # Image generation
 
-**63 image models** spanning text-to-image, image editing, inpainting, style transfer, background tools, upscaling, and vector/SVG output.
+**64 image models** spanning text-to-image, image editing, inpainting, style transfer, background tools, upscaling, and vector/SVG output.
 
 ## Quick start
 

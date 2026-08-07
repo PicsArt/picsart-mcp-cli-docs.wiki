@@ -1,8 +1,8 @@
 # Model Catalog
 
-All **168 models** from **32 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
+All **174 models** from **32 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
 
-## Image (63)
+## Image (64)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -66,17 +66,19 @@ All **168 models** from **32 providers**. Every model works from both the [CLI Q
 | Reve | `reve` | [Reve](Provider-Reve) | Text→Image |
 | Runway Gen4 Ref | `runway-gen4-ref` | [Runway](Provider-Runway) | Image→Image |
 | Seedream 4.5 | `seedream-4.5` | [Seedream](Provider-Seedream) | Text→Image |
+| Seedream 4.7 | `seedream-4.7` | [Seedream](Provider-Seedream) | Text→Image |
 | Seedream 5.0 Lite | `seedream-5.0-lite` | [Seedream](Provider-Seedream) | Text→Image |
 | Seedream 5.0 Pro | `seedream-5.0-pro` | [Seedream](Provider-Seedream) | Text→Image |
 | Topaz Image Upscale | `topaz-upscale-image` | [Topaz](Provider-Topaz) | Image→Image |
 
-## Video (76)
+## Video (81)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
 | ByteDance OmniHuman | `bytedance-omnihuman-v1.5` | [ByteDance](Provider-Bytedance) | Image→Video |
 | ByteDance Upscaler | `bytedance-video-upscaler` | [ByteDance](Provider-Bytedance) | Video→Video |
 | Creatify Aurora HD | `creatify-aurora` | [Creatify](Provider-Creatify) | Image→Video |
+| Flux 3 Video | `flux-3-video` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Video |
 | Gemini Omni | `gemini-omni-flash-preview` | [Google](Provider-Google) | Text→Video |
 | Veo 3.1 | `veo-3.1` | [Google](Provider-Google) | Text→Video |
 | Veo 3.1 Fast | `veo-3.1-fast` | [Google](Provider-Google) | Text→Video |
@@ -91,6 +93,7 @@ All **168 models** from **32 providers**. Every model works from both the [CLI Q
 | Happy Horse 1.1 | `happyhorse-1.1-t2v` | [Happy Horse](Provider-Happyhorse) | Text→Video |
 | Happy Horse 1.1 Ref-to-Video | `happyhorse-1.1-r2v` | [Happy Horse](Provider-Happyhorse) | Image→Video |
 | HeyGen Talking Photo | `heygen-talking-photo` | [HeyGen](Provider-Heygen) | Image→Video |
+| HeyGen Video Avatar | `heygen-video-avatar` | [HeyGen](Provider-Heygen) | Text→Video |
 | Kling Avatar | `kling-avatar` | [Kling](Provider-Kling) | Image→Video |
 | Kling Motion Control 2.6 | `kling-motion-control` | [Kling](Provider-Kling) | Image→Video |
 | Kling Motion Control V3 | `kling-motion-control-v3` | [Kling](Provider-Kling) | Image→Video |
@@ -142,6 +145,9 @@ All **168 models** from **32 providers**. Every model works from both the [CLI Q
 | Seedance 2.0 Mini Video Extend | `seedance-2.0-mini-video-extend` | [Seedance](Provider-Seedance) | Video→Video |
 | Seedance 2.0 Video Edit | `seedance-2.0-video-edit` | [Seedance](Provider-Seedance) | Video→Video |
 | Seedance 2.0 Video Extend | `seedance-2.0-video-extend` | [Seedance](Provider-Seedance) | Video→Video |
+| Seedance 2.5 | `seedance-2.5` | [Seedance](Provider-Seedance) | Text→Video |
+| Seedance 2.5 Video Edit | `seedance-2.5-video-edit` | [Seedance](Provider-Seedance) | Video→Video |
+| Seedance 2.5 Video Extend | `seedance-2.5-video-extend` | [Seedance](Provider-Seedance) | Video→Video |
 | Topaz Video Upscale | `topaz-upscale-video` | [Topaz](Provider-Topaz) | Video→Video |
 | VEED Fabric 1.0 | `veed-fabric-v1` | [VEED](Provider-Veed) | Image→Video |
 | VEED Fabric 1.0 Fast | `veed-fabric-v1-fast` | [VEED](Provider-Veed) | Image→Video |

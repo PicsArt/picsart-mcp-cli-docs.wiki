@@ -1,6 +1,6 @@
 # Model Reference
 
-The full Picsart AI Playground catalog: **168 models** from **32 providers**, across image, video, audio, and text. Every model is usable from both the [gen-ai CLI](CLI-Quickstart) and the [MCP server](MCP-Quickstart) with the same id.
+The full Picsart AI Playground catalog: **174 models** from **32 providers**, across image, video, audio, and text. Every model is usable from both the [gen-ai CLI](CLI-Quickstart) and the [MCP server](MCP-Quickstart) with the same id.
 
 <div class="reference-cta">
 

@@ -2,6 +2,19 @@
 
 Notable changes to the Picsart model catalog and these docs. Newest first. The catalog is served by `@picsart/ai-sdk`; the same models are reachable from the [CLI](CLI-Quickstart), the [MCP server](MCP-Quickstart), and [Skills](Skills).
 
+## 2026-08-07
+
+**Catalog refresh** — now **174 production models across 32 providers** (`@picsart/ai-sdk` 3.35.6).
+
+### New
+
+- **Seedance 2.5** — ByteDance's next-generation video model, with companion **Seedance 2.5 Video Edit** (edit an existing clip from a prompt) and **Seedance 2.5 Video Extend** (continue a clip past its original end). See [Seedance](Provider-Seedance).
+- **Seedream 4.7** — text-to-image up to 4K with multi-image reference input and batch counts up to 10. See [Seedream](Provider-Seedream).
+- **Flux 3 Video** — Black Forest Labs' first video model on Picsart: text-to-video and image-to-video up to 20 seconds at FHD, with native audio generation and a fast `--draft` mode. This makes Flux a multi-mode provider. See [Flux](Provider-Flux).
+- **HeyGen Video Avatar** — pick a HeyGen avatar and voice, supply a script, and get a lip-synced presenter video up to 4K. Unlike Talking Photo it needs no input image. See [HeyGen](Provider-Heygen).
+
+---
+
 ## 2026-07-31
 
 **AI Playground · July 31 Release** — catalog refreshed to **168 production models across 32 providers** (`@picsart/ai-sdk` 3.30.0).
