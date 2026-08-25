@@ -1,8 +1,8 @@
 # Model Catalog
 
-All **174 models** from **32 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
+All **176 models** from **31 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
 
-## Image (64)
+## Image (65)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -11,14 +11,12 @@ All **174 models** from **32 providers**. Every model works from both the [CLI Q
 | Flux 2 Pro | `flux-2-pro` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Image |
 | Flux Kontext Max | `flux-kontext-max` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Image |
 | Flux Kontext Pro | `flux-kontext-pro` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Image |
-| Imagen 4.0 | `imagen-4.0` | [Google](Provider-Google) | Text→Image |
-| Imagen 4.0 Fast | `imagen-4.0-fast` | [Google](Provider-Google) | Text→Image |
-| Imagen 4.0 Ultra | `imagen-4.0-ultra` | [Google](Provider-Google) | Text→Image |
 | Nano Banana | `gemini-2.5-flash-image` | [Google](Provider-Google) | Text→Image |
 | Nano Banana 2 | `gemini-3.1-flash-image` | [Google](Provider-Google) | Text→Image |
 | Nano Banana 2 Lite | `gemini-3.1-flash-lite-image` | [Google](Provider-Google) | Text→Image |
 | Nano Banana Pro | `gemini-3-pro-image` | [Google](Provider-Google) | Text→Image |
 | Grok Imagine | `grok-imagine-image` | [Grok (xAI)](Provider-Grok) | Text→Image |
+| Grok Imagine 2.0 | `grok-imagine-image-2.0` | [Grok (xAI)](Provider-Grok) | Text→Image |
 | Grok Imagine Quality | `grok-imagine-image-quality` | [Grok (xAI)](Provider-Grok) | Text→Image |
 | Hunyuan V3 | `hunyuan-v3` | [Hunyuan](Provider-Hunyuan) | Text→Image |
 | Ideogram 4.0 | `ideogram-v4` | [Ideogram](Provider-Ideogram) | Text→Image |
@@ -27,7 +25,6 @@ All **174 models** from **32 providers**. Every model works from both the [CLI Q
 | Ideogram v3 | `ideogram-v3` | [Ideogram](Provider-Ideogram) | Text→Image |
 | Kling 3.0 Image | `kling-3.0-image` | [Kling](Provider-Kling) | Text→Image |
 | Kling O1 Image | `kling-o1-image` | [Kling](Provider-Kling) | Text→Image |
-| Kling V2 New Image | `kling-v2-new-image` | [Kling](Provider-Kling) | Text→Image |
 | Luma UNI-1 | `luma-uni-1` | [Luma](Provider-Luma) | Text→Image |
 | Luma UNI-1 Max | `luma-uni-1-max` | [Luma](Provider-Luma) | Text→Image |
 | GPT Image 1.5 | `gpt-image-1.5` | [OpenAI](Provider-Openai) | Text→Image |
@@ -36,13 +33,13 @@ All **174 models** from **32 providers**. Every model works from both the [CLI Q
 | Flux 2 Klein 4B | `picsart-flux-2-klein` | [Picsart](Provider-Picsart) | Text→Image |
 | Picsart Angle Change | `picsart-qwen-image-edit-angle` | [Picsart](Provider-Picsart) | Image→Image |
 | Picsart Change Background | `picsart-change-bg` | [Picsart](Provider-Picsart) | Image→Image |
+| Picsart Effects | `picsart-flow` | [Picsart](Provider-Picsart) | Image→Image |
 | Picsart Image Edit | `picsart-qwen-image-edit` | [Picsart](Provider-Picsart) | Image→Image |
 | Picsart Makeup | `picsart-qwen-makeup` | [Picsart](Provider-Picsart) | Image→Image |
 | Picsart SANA-Sprint | `picsart-sana-sprint-v1` | [Picsart](Provider-Picsart) | Text→Image |
 | Remove Background | `picsart-sod-v8-2` | [Picsart](Provider-Picsart) | Image→Image |
 | Qwen 2 | `qwen-image-2` | [Qwen (Alibaba)](Provider-Qwen) | Text→Image |
 | Qwen 2 Pro | `qwen-image-2-pro` | [Qwen (Alibaba)](Provider-Qwen) | Text→Image |
-| Qwen Edit Plus | `qwen-image-edit-plus` | [Qwen (Alibaba)](Provider-Qwen) | Image→Image |
 | Recraft Creative Upscale | `recraft-creative-upscale` | [Recraft](Provider-Recraft) | Image→Image |
 | Recraft Crisp Upscale | `recraft-crisp-upscale` | [Recraft](Provider-Recraft) | Image→Image |
 | Recraft Explore | `recraft-explore` | [Recraft](Provider-Recraft) | Text→Image |
@@ -53,6 +50,10 @@ All **174 models** from **32 providers**. Every model works from both the [CLI Q
 | Recraft V4 | `recraftv4` | [Recraft](Provider-Recraft) | Text→Image |
 | Recraft V4 Pro | `recraftv4_pro` | [Recraft](Provider-Recraft) | Text→Image |
 | Recraft V4 Pro Vector | `recraftv4_pro_vector` | [Recraft](Provider-Recraft) | Text→Image |
+| Recraft V4 Styles | `recraftv4_styles` | [Recraft](Provider-Recraft) | Text→Image |
+| Recraft V4 Styles Pro | `recraftv4_styles_pro` | [Recraft](Provider-Recraft) | Text→Image |
+| Recraft V4 Styles Pro Vector | `recraftv4_styles_pro_vector` | [Recraft](Provider-Recraft) | Text→Image |
+| Recraft V4 Styles Vector | `recraftv4_styles_vector` | [Recraft](Provider-Recraft) | Text→Image |
 | Recraft V4 Vector | `recraftv4_vector` | [Recraft](Provider-Recraft) | Text→Image |
 | Recraft V4.1 | `recraftv4_1` | [Recraft](Provider-Recraft) | Text→Image |
 | Recraft V4.1 Pro | `recraftv4_1_pro` | [Recraft](Provider-Recraft) | Text→Image |
@@ -71,12 +72,12 @@ All **174 models** from **32 providers**. Every model works from both the [CLI Q
 | Seedream 5.0 Pro | `seedream-5.0-pro` | [Seedream](Provider-Seedream) | Text→Image |
 | Topaz Image Upscale | `topaz-upscale-image` | [Topaz](Provider-Topaz) | Image→Image |
 
-## Video (81)
+## Video (80)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
 | ByteDance OmniHuman | `bytedance-omnihuman-v1.5` | [ByteDance](Provider-Bytedance) | Image→Video |
-| ByteDance Upscaler | `bytedance-video-upscaler` | [ByteDance](Provider-Bytedance) | Video→Video |
+| ByteDance Video Enhance | `bytedance-video-enhance` | [ByteDance](Provider-Bytedance) | Video→Video |
 | Creatify Aurora HD | `creatify-aurora` | [Creatify](Provider-Creatify) | Image→Video |
 | Flux 3 Video | `flux-3-video` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Video |
 | Gemini Omni | `gemini-omni-flash-preview` | [Google](Provider-Google) | Text→Video |
@@ -124,9 +125,7 @@ All **174 models** from **32 providers**. Every model works from both the [CLI Q
 | Sora 2 Extend | `sora-2-extend` | [OpenAI](Provider-Openai) | Video→Video |
 | Sora 2 Pro | `sora-2-pro` | [OpenAI](Provider-Openai) | Text→Video |
 | OVI | `ovi` | [OVI](Provider-Ovi) | Text→Video |
-| Pika | `pika-2.2` | [Pika](Provider-Pika) | Text→Video |
-| Pika Frames | `pika-2.2-frames` | [Pika](Provider-Pika) | Image→Video |
-| Pika Scenes | `pika-2.2-scenes` | [Pika](Provider-Pika) | Image→Video |
+| Picsart Effects Video | `picsart-flow-video` | [Picsart](Provider-Picsart) | Image→Video |
 | PixVerse C1 | `pixverse-c1` | [PixVerse](Provider-Pixverse) | Text→Video |
 | PixVerse C1 Fusion | `pixverse-c1-fusion` | [PixVerse](Provider-Pixverse) | Image→Video |
 | PixVerse C1 Image | `pixverse-c1-image` | [PixVerse](Provider-Pixverse) | Image→Video |
@@ -156,8 +155,9 @@ All **174 models** from **32 providers**. Every model works from both the [CLI Q
 | Wan 2.7 Image-to-Video | `wan-2.7-i2v` | [Wan (Alibaba)](Provider-Wan) | Image→Video |
 | Wan 2.7 Ref-to-Video | `wan-2.7-r2v` | [Wan (Alibaba)](Provider-Wan) | Video→Video |
 | Wan 2.7 Video Edit | `wan-2.7-video-edit` | [Wan (Alibaba)](Provider-Wan) | Video→Video |
+| Wan 3.0 | `wan-3.0-video` | [Wan (Alibaba)](Provider-Wan) | Text→Video |
 
-## Audio (22)
+## Audio (23)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -181,10 +181,11 @@ All **174 models** from **32 providers**. Every model works from both the [CLI Q
 | Kling T2A | `kling-t2a` | [Kling](Provider-Kling) | t2a |
 | Kling V2A | `kling-v2a` | [Kling](Provider-Kling) | v2a |
 | MiniMax Music v2 | `minimax-music-v2` | [MiniMax](Provider-Minimax) | Music |
+| MiniMax Music v3 | `minimax-music-v3` | [MiniMax](Provider-Minimax) | Music |
 | Seed Audio | `seed-audio-1.0` | [Seed Audio](Provider-Seedaudio) | Text→Speech |
 | Seed Audio Multilingual | `seed-audio-1.0-multilingual` | [Seed Audio](Provider-Seedaudio) | Text→Speech |
 
-## Text & Analysis (7)
+## Text & Analysis (8)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -194,4 +195,5 @@ All **174 models** from **32 providers**. Every model works from both the [CLI Q
 | Gemini 3 Pro | `gemini-3-pro` | [Google](Provider-Google) | Video→Text |
 | Gemini 3.5 Flash Lite | `gemini-3.5-flash-lite` | [Google](Provider-Google) | Image→Text |
 | Gemini 3.6 Flash | `gemini-3.6-flash` | [Google](Provider-Google) | Image→Text |
+| Gemini 3.7 Flash | `gemini-3.7-flash` | [Google](Provider-Google) | Image→Text |
 | GPT-5.5 | `gpt-5.5` | [OpenAI](Provider-Openai) | Image→Text |

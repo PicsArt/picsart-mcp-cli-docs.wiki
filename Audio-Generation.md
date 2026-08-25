@@ -1,6 +1,6 @@
 # Audio generation
 
-**22 audio models** for text-to-speech, music, sound effects, voice design, dubbing, and speech-to-speech.
+**23 audio models** for text-to-speech, music, sound effects, voice design, dubbing, and speech-to-speech.
 
 ## Quick start
 
@@ -29,7 +29,7 @@ gen-ai generate -m eleven-v3 -p "Welcome to Picsart AI Playground."
 | [ElevenLabs](Provider-Elevenlabs) | 10 — v3, Multilingual v2, SFX, STS, Dubbing, Voice Design, Audio Isolation, Voice Previews | The most complete voice suite |
 | [Google](Provider-Google) | Gemini 2.5 Flash/Pro TTS, Lyria 3 Clip/Pro | High-quality TTS + music |
 | [Kling](Provider-Kling) | Kling T2A, V2A | Text-to-audio & video-to-audio scoring |
-| [MiniMax](Provider-Minimax) | MiniMax Music v2 | Full original tracks from a prompt |
+| [MiniMax](Provider-Minimax) | MiniMax Music v3, v2 | Full original tracks from a prompt |
 | [Grok](Provider-Grok) | Grok TTS | Fast natural speech |
 | [Seed Audio](Provider-Seedaudio) | Seed Audio, Seed Audio Multilingual | 20 languages, named voices, and voice cloning |
 

@@ -3,8 +3,6 @@
 **Getting Started**
 
 - [Introduction](Introduction)
-- [Which tool is right for me?](Which-Tool)
-- [What is MCP?](What-Is-MCP)
 - [Installation](Installation)
 - [Authentication](Authentication)
 
@@ -13,33 +11,6 @@
 - [CLI Quickstart](CLI-Quickstart)
 - [MCP Quickstart](MCP-Quickstart)
 - [Skills](Skills)
-- [SDK](SDK)
-- [REST API](REST-API)
-
-**Integrations**
-
-- [All integrations](Integrations)
-- [AnythingLLM](Integration-AnythingLLM)
-- [ChatGPT](Integration-ChatGPT)
-- [Claude Code](Integration-Claude-Code)
-- [Codex](Integration-Codex)
-- [Copilot Studio](Integration-Copilot-Studio)
-- [Cursor](Integration-Cursor)
-- [Dify](Integration-Dify)
-- [Gemini CLI](Integration-Gemini-CLI)
-- [Goose](Integration-Goose)
-- [Gumloop](Integration-Gumloop)
-- [Hermes Agent](Integration-Hermes-Agent)
-- [LibreChat](Integration-LibreChat)
-- [LM Studio](Integration-LM-Studio)
-- [LobeHub](Integration-LobeHub)
-- [n8n](Integration-n8n)
-- [NemoClaw](Integration-NemoClaw)
-- [Open WebUI](Integration-Open-WebUI)
-- [OpenClaw](Integration-OpenClaw)
-- [Raycast](Integration-Raycast)
-- [VS Code](Integration-VS-Code)
-- [Windsurf](Integration-Windsurf)
 
 **Concepts**
 
@@ -48,6 +19,19 @@
 - [Pricing](Pricing)
 - [Batch](Batch)
 
+**Connect your agent**
+
+- [What is MCP?](What-Is-MCP)
+- [Which tool?](Which-Tool)
+- [All integrations](Integrations)
+
+**Build on it**
+
+- [REST API](REST-API)
+- [SDK](SDK)
+- [Local files](Local-Files)
+- [Media tools](Media-Tools)
+
 **Model Reference**
 
 - [Overview](Model-Reference)
@@ -55,7 +39,6 @@
 - [Image](Image-Generation)
 - [Video](Video-Generation)
 - [Audio](Audio-Generation)
-- [Text & Analysis](Text-And-Analysis)
 
 **Providers**
 
@@ -79,7 +62,6 @@
 - [OpenAI](Provider-Openai)
 - [OVI](Provider-Ovi)
 - [Picsart](Provider-Picsart)
-- [Pika](Provider-Pika)
 - [PixVerse](Provider-Pixverse)
 - [Qwen (Alibaba)](Provider-Qwen)
 - [Recraft](Provider-Recraft)
