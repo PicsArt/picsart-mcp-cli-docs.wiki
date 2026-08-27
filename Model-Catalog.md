@@ -1,6 +1,6 @@
 # Model Catalog
 
-All **176 models** from **31 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
+All **178 models** from **31 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
 
 ## Image (65)
 
@@ -72,7 +72,7 @@ All **176 models** from **31 providers**. Every model works from both the [CLI Q
 | Seedream 5.0 Pro | `seedream-5.0-pro` | [Seedream](Provider-Seedream) | Text→Image |
 | Topaz Image Upscale | `topaz-upscale-image` | [Topaz](Provider-Topaz) | Image→Image |
 
-## Video (80)
+## Video (82)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -81,13 +81,14 @@ All **176 models** from **31 providers**. Every model works from both the [CLI Q
 | Creatify Aurora HD | `creatify-aurora` | [Creatify](Provider-Creatify) | Image→Video |
 | Flux 3 Video | `flux-3-video` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Video |
 | Gemini Omni | `gemini-omni-flash-preview` | [Google](Provider-Google) | Text→Video |
+| Gemini Omni 1.2 Flash | `gemini-omni-1.1-flash-preview` | [Google](Provider-Google) | Text→Video |
 | Veo 3.1 | `veo-3.1` | [Google](Provider-Google) | Text→Video |
 | Veo 3.1 Fast | `veo-3.1-fast` | [Google](Provider-Google) | Text→Video |
 | Veo 3.1 Lite | `veo-3.1-lite` | [Google](Provider-Google) | Text→Video |
 | Grok Edit Video | `grok-edit-video` | [Grok (xAI)](Provider-Grok) | Video→Video |
 | Grok Extend Video | `grok-extend-video` | [Grok (xAI)](Provider-Grok) | Video→Video |
 | Grok Imagine 1.0 | `grok-imagine-video` | [Grok (xAI)](Provider-Grok) | Text→Video |
-| Grok Imagine 1.5 | `grok-imagine-video-1.5` | [Grok (xAI)](Provider-Grok) | Image→Video |
+| Grok Imagine 1.5 | `grok-imagine-video-1.5` | [Grok (xAI)](Provider-Grok) | Text→Video |
 | Happy Horse 1.0 | `happyhorse-1.0-t2v` | [Happy Horse](Provider-Happyhorse) | Text→Video |
 | Happy Horse 1.0 Ref-to-Video | `happyhorse-1.0-r2v` | [Happy Horse](Provider-Happyhorse) | Image→Video |
 | Happy Horse 1.0 Video Edit | `happyhorse-1.0-video-edit` | [Happy Horse](Provider-Happyhorse) | Video→Video |
@@ -156,6 +157,7 @@ All **176 models** from **31 providers**. Every model works from both the [CLI Q
 | Wan 2.7 Ref-to-Video | `wan-2.7-r2v` | [Wan (Alibaba)](Provider-Wan) | Video→Video |
 | Wan 2.7 Video Edit | `wan-2.7-video-edit` | [Wan (Alibaba)](Provider-Wan) | Video→Video |
 | Wan 3.0 | `wan-3.0-video` | [Wan (Alibaba)](Provider-Wan) | Text→Video |
+| Wan 3.0 Prime | `wan-3.0-video-prime` | [Wan (Alibaba)](Provider-Wan) | Text→Video |
 
 ## Audio (23)
 

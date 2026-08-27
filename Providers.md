@@ -5,7 +5,7 @@ The **31 providers** behind Picsart AI Playground. Each page lists its models wi
 | Provider | Models | Modes |
 |---|---|---|
 | [Recraft](Provider-Recraft) | 24 | image |
-| [Google](Provider-Google) | 16 | image · video · audio · text |
+| [Google](Provider-Google) | 17 | image · video · audio · text |
 | [Kling](Provider-Kling) | 13 | image · video · audio |
 | [Seedance](Provider-Seedance) | 12 | video |
 | [ElevenLabs](Provider-Elevenlabs) | 11 | audio |
@@ -16,9 +16,9 @@ The **31 providers** behind Picsart AI Playground. Each page lists its models wi
 | [Flux (Black Forest Labs)](Provider-Flux) | 6 | image · video |
 | [OpenAI](Provider-Openai) | 6 | image · video · text |
 | [PixVerse](Provider-Pixverse) | 6 | video |
+| [Wan (Alibaba)](Provider-Wan) | 6 | video |
 | [Happy Horse](Provider-Happyhorse) | 5 | video |
 | [LTX (Lightricks)](Provider-Ltx) | 5 | video |
-| [Wan (Alibaba)](Provider-Wan) | 5 | video |
 | [Ideogram](Provider-Ideogram) | 4 | image |
 | [Runway](Provider-Runway) | 4 | image · video |
 | [Seedream](Provider-Seedream) | 4 | image |

@@ -1,6 +1,6 @@
 # Video generation
 
-**80 video models** across text-to-video, image-to-video, video-to-video editing, and clip extension.
+**82 video models** across text-to-video, image-to-video, video-to-video editing, and clip extension.
 
 ## Quick start
 
@@ -21,7 +21,7 @@ gen-ai generate -m kling-motion-control-v3 -p "slow push in" -i ./portrait.jpg
 
 | Type | Command | Models |
 |---|---|---|
-| `t2v` text→video | `gen-ai generate` | Seedance 2.5 / 2.0, Kling V3, Sora 2 / Pro, Veo 3.1, Wan 3.0, Flux 3 Video, Hailuo 2.3, LTX, Luma Ray 2, HeyGen Video Avatar |
+| `t2v` text→video | `gen-ai generate` | Seedance 2.5 / 2.0, Kling V3, Sora 2 / Pro, Veo 3.1, Gemini Omni, Wan 3.0 / 3.0 Prime, Flux 3 Video, Hailuo 2.3, LTX, Luma Ray 2, HeyGen Video Avatar |
 | `i2v` image→video | `gen-ai generate -i` | Kling Motion Control, Wan 2.7 I2V, Runway Gen4 Ref, Picsart Effects Video, VEED Fabric, HeyGen, Creatify |
 | `v2v` video→video | `gen-ai generate --video` / `gen-ai extend` | Seedance Video Edit/Extend, Wan Video Edit, Runway Aleph, Grok Edit/Extend, LTX Extend/Retake, Sora 2 Extend |
 
@@ -30,10 +30,10 @@ gen-ai generate -m kling-motion-control-v3 -p "slow push in" -i ./portrait.jpg
 | Provider | Models | Highlights |
 |---|---|---|
 | [Seedance](Provider-Seedance) | Seedance 2.0 (+ Fast, Edit, Extend) | Reference image, keyframes, native audio, 4–15s |
-| [Google](Provider-Google) | Veo 3.1 / Fast / Lite | 1080p+, native audio, chainable extend |
+| [Google](Provider-Google) | Veo 3.1 / Fast / Lite, Gemini Omni | 1080p+, native audio, chainable extend; Omni adds 4K + video extension |
 | [OpenAI](Provider-Openai) | Sora 2, Sora 2 Pro, Sora 2 Extend | Photoreal motion + synced audio |
 | [Kling](Provider-Kling) | Kling V3, Video O1, Motion Control, Avatar, Effects | High-motion; motion control from a still |
-| [Wan](Provider-Wan) | Wan 3.0, Wan 2.7 (t2v/i2v/r2v/edit) | Versatile, crisp detail |
+| [Wan](Provider-Wan) | Wan 3.0, Wan 3.0 Prime, Wan 2.7 (t2v/i2v/r2v/edit) | Versatile, crisp detail; Prime is up to 7x faster |
 | [Runway](Provider-Runway) | Gen 4.5, Aleph, Gen4 Ref, Avatar | Editing & reference workflows |
 | [MiniMax](Provider-Minimax) | Hailuo 03, Hailuo 2.3 (+ Pro/Fast) | Up to 2K; multimodal references |
 | [LTX](Provider-Ltx) | LTX 2.3 Pro/Fast, A2V, Extend, Retake | Audio-to-video & re-takes |
