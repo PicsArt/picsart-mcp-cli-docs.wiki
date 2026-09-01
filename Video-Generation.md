@@ -1,6 +1,6 @@
 # Video generation
 
-**82 video models** across text-to-video, image-to-video, video-to-video editing, and clip extension.
+**84 video models** across text-to-video, image-to-video, video-to-video editing, and clip extension.
 
 ## Quick start
 

@@ -12,8 +12,8 @@ The **31 providers** behind Picsart AI Playground. Each page lists its models wi
 | [Picsart](Provider-Picsart) | 10 | image · video |
 | [Luma](Provider-Luma) | 9 | image · video |
 | [Grok (xAI)](Provider-Grok) | 8 | image · video · audio |
-| [MiniMax](Provider-Minimax) | 7 | video · audio |
-| [Flux (Black Forest Labs)](Provider-Flux) | 6 | image · video |
+| [MiniMax](Provider-Minimax) | 8 | video · audio |
+| [Flux (Black Forest Labs)](Provider-Flux) | 7 | image · video |
 | [OpenAI](Provider-Openai) | 6 | image · video · text |
 | [PixVerse](Provider-Pixverse) | 6 | video |
 | [Wan (Alibaba)](Provider-Wan) | 6 | video |
@@ -23,9 +23,9 @@ The **31 providers** behind Picsart AI Playground. Each page lists its models wi
 | [Runway](Provider-Runway) | 4 | image · video |
 | [Seedream](Provider-Seedream) | 4 | image |
 | [Anthropic](Provider-Anthropic) | 3 | text |
+| [Qwen (Alibaba)](Provider-Qwen) | 3 | image |
 | [ByteDance](Provider-Bytedance) | 2 | video |
 | [HeyGen](Provider-Heygen) | 2 | video |
-| [Qwen (Alibaba)](Provider-Qwen) | 2 | image |
 | [Seed Audio](Provider-Seedaudio) | 2 | audio |
 | [Topaz](Provider-Topaz) | 2 | image · video |
 | [VEED](Provider-Veed) | 2 | video |

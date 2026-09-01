@@ -1,8 +1,8 @@
 # Model Catalog
 
-All **178 models** from **31 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
+All **181 models** from **31 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
 
-## Image (65)
+## Image (66)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -40,6 +40,7 @@ All **178 models** from **31 providers**. Every model works from both the [CLI Q
 | Remove Background | `picsart-sod-v8-2` | [Picsart](Provider-Picsart) | Image→Image |
 | Qwen 2 | `qwen-image-2` | [Qwen (Alibaba)](Provider-Qwen) | Text→Image |
 | Qwen 2 Pro | `qwen-image-2-pro` | [Qwen (Alibaba)](Provider-Qwen) | Text→Image |
+| Qwen 3.0 Pro | `qwen-image-3.0-pro` | [Qwen (Alibaba)](Provider-Qwen) | Text→Image |
 | Recraft Creative Upscale | `recraft-creative-upscale` | [Recraft](Provider-Recraft) | Image→Image |
 | Recraft Crisp Upscale | `recraft-crisp-upscale` | [Recraft](Provider-Recraft) | Image→Image |
 | Recraft Explore | `recraft-explore` | [Recraft](Provider-Recraft) | Text→Image |
@@ -72,7 +73,7 @@ All **178 models** from **31 providers**. Every model works from both the [CLI Q
 | Seedream 5.0 Pro | `seedream-5.0-pro` | [Seedream](Provider-Seedream) | Text→Image |
 | Topaz Image Upscale | `topaz-upscale-image` | [Topaz](Provider-Topaz) | Image→Image |
 
-## Video (82)
+## Video (84)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -80,8 +81,9 @@ All **178 models** from **31 providers**. Every model works from both the [CLI Q
 | ByteDance Video Enhance | `bytedance-video-enhance` | [ByteDance](Provider-Bytedance) | Video→Video |
 | Creatify Aurora HD | `creatify-aurora` | [Creatify](Provider-Creatify) | Image→Video |
 | Flux 3 Video | `flux-3-video` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Video |
+| Flux Video Upscale | `flux-video-upscale` | [Flux (Black Forest Labs)](Provider-Flux) | Video→Video |
 | Gemini Omni | `gemini-omni-flash-preview` | [Google](Provider-Google) | Text→Video |
-| Gemini Omni 1.2 Flash | `gemini-omni-1.1-flash-preview` | [Google](Provider-Google) | Text→Video |
+| Gemini Omni 1.1 Flash | `gemini-omni-1.1-flash-preview` | [Google](Provider-Google) | Text→Video |
 | Veo 3.1 | `veo-3.1` | [Google](Provider-Google) | Text→Video |
 | Veo 3.1 Fast | `veo-3.1-fast` | [Google](Provider-Google) | Text→Video |
 | Veo 3.1 Lite | `veo-3.1-lite` | [Google](Provider-Google) | Text→Video |
@@ -117,11 +119,12 @@ All **178 models** from **31 providers**. Every model works from both the [CLI Q
 | Luma Ray 3.2 | `luma-ray-3.2` | [Luma](Provider-Luma) | Text→Video |
 | Luma Ray 3.2 Edit | `luma-ray-3.2-edit` | [Luma](Provider-Luma) | Video→Video |
 | Luma Ray 3.2 Reframe | `luma-ray-3.2-reframe-video` | [Luma](Provider-Luma) | Video→Video |
-| Hailuo 03 | `hailuo-03` | [MiniMax](Provider-Minimax) | Text→Video |
 | Hailuo 2.3 | `hailuo-2.3` | [MiniMax](Provider-Minimax) | Text→Video |
 | Hailuo 2.3 Fast | `hailuo-2.3-fast` | [MiniMax](Provider-Minimax) | Image→Video |
 | Hailuo 2.3 Fast Pro | `hailuo-2.3-fast-pro` | [MiniMax](Provider-Minimax) | Image→Video |
 | Hailuo 2.3 Pro | `hailuo-2.3-pro` | [MiniMax](Provider-Minimax) | Text→Video |
+| MiniMax H3 | `minimax-h3` | [MiniMax](Provider-Minimax) | Text→Video |
+| MiniMax H3 Max | `minimax-h3-max` | [MiniMax](Provider-Minimax) | Text→Video |
 | Sora 2 | `sora-2` | [OpenAI](Provider-Openai) | Text→Video |
 | Sora 2 Extend | `sora-2-extend` | [OpenAI](Provider-Openai) | Video→Video |
 | Sora 2 Pro | `sora-2-pro` | [OpenAI](Provider-Openai) | Text→Video |
