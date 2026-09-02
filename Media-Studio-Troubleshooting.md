@@ -92,4 +92,4 @@ you've rendered are also in your Picsart Drive.
 
 - Ask *"what can Picsart Media Studio do?"* — it can list the jobs it knows how to do
 - **[What you can do](Media-Studio-Tools)** — every tool and what it's for
-- **[Overview](Media-Tools)** — what Media Studio is, and how to connect
+- **[Overview](Media-Studio)** — what Media Studio is, and how to connect

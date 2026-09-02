@@ -95,7 +95,7 @@ building video and images out of material you already have.
 
 > **Building rather than generating?**
 >
-> **[Picsart Media Studio](Media-Tools)** is a connector dedicated to that kind of work. It is
+> **[Picsart Media Studio](Media-Studio)** is a connector dedicated to that kind of work. It is
 > added and signed in to separately, and sits happily alongside this one.
 
 Every tool is available to the agent once connected. Tools that do not spend credits are free to call as many times as needed.

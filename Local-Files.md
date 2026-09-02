@@ -7,7 +7,7 @@
 > anywhere. `/Users/me/photo.jpg` will never work.
 >
 > Some gen-ai tools additionally accept an inline `data:` URI. On
-> [Picsart Media Studio](Media-Tools) you don't need either — it has its own uploader, which is
+> [Picsart Media Studio](Media-Studio) you don't need either — it has its own uploader, which is
 > route **D** below.
 
 This is not an oversight. An MCP server runs somewhere else (Picsart's infrastructure); it has no
@@ -27,7 +27,7 @@ Pick by which connector you are using, and by what your agent host can do.
 | **A. Picsart CLI upload** | Shell access | Anything — the general answer | Free, no tokens |
 | **B. Chat attachment** | A host that forwards attachments (e.g. the ChatGPT app) | Files the user drags into the chat | Free, no tokens |
 | **C. `data:` URI** | Nothing | Small images only, as a stopgap | **Very expensive in tokens** |
-| **D. Media Studio upload widget** | The [Media Studio](Media-Tools) connector | Any local file, on the `picsart_media_*` surface | Free, no tokens |
+| **D. Media Studio upload widget** | The [Media Studio](Media-Studio) connector | Any local file, on the `picsart_media_*` surface | Free, no tokens |
 
 ## A. Shell-capable agent → the Picsart CLI
 
@@ -130,7 +130,7 @@ The returned CDN URL is stable and publicly fetchable by the generation and rend
 
 ## D. Media Studio → the built-in uploader
 
-[Picsart Media Studio](Media-Tools) has its own uploader. Ask Claude to open it, drop the file
+[Picsart Media Studio](Media-Studio) has its own uploader. Ask Claude to open it, drop the file
 in, and carry on — it uploads straight from your browser, and you can also pick a file already in
 your Picsart Drive.
 

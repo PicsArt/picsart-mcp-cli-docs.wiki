@@ -33,7 +33,7 @@
 
 **Picsart Media Studio**
 
-- [Overview](Media-Tools)
+- [Overview](Media-Studio)
 - [What you can do](Media-Studio-Tools)
 - [Troubleshooting](Media-Studio-Troubleshooting)
 

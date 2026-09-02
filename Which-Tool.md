@@ -44,12 +44,12 @@ A generative model is the wrong tool for this. If you need clips joined, caption
 card over your own footage, a slideshow from a template, or a video reframed for a phone screen, you
 want something that assembles material you already have.
 
-[Media Studio](Media-Tools) is a separate MCP connector: you ask Claude for what you want, it
+[Media Studio](Media-Studio) is a separate MCP connector: you ask Claude for what you want, it
 builds the piece from your files and its templates, and renders the result. It works alongside the
 generative tools rather than replacing them — make an asset with the
 [Picsart MCP server](MCP-Quickstart), then build it into something here.
 
-- [Media Studio overview](Media-Tools)
+- [Media Studio overview](Media-Studio)
 - [What you can do](Media-Studio-Tools)
 
 ---

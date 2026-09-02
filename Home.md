@@ -33,7 +33,7 @@
 
 Build videos, slideshows and captioned clips from your own footage and ready-made templates, by asking Claude.
 
-- **[Overview](Media-Tools)** · **[What you can do](Media-Studio-Tools)** · **[Troubleshooting](Media-Studio-Troubleshooting)**
+- **[Overview](Media-Studio)** · **[What you can do](Media-Studio-Tools)** · **[Troubleshooting](Media-Studio-Troubleshooting)**
 
 ## Model Reference
 

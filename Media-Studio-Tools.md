@@ -86,5 +86,5 @@ These three read a video you supply and report back on it. They don't change it.
 
 ## More
 
-- **[Overview](Media-Tools)** — what Media Studio is, and how to connect
+- **[Overview](Media-Studio)** — what Media Studio is, and how to connect
 - **[Troubleshooting](Media-Studio-Troubleshooting)** — what to do when something doesn't work
