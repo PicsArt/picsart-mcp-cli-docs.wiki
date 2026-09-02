@@ -27,7 +27,13 @@
 
 ## Build on it
 
-- **[REST API](REST-API)** · **[SDK](SDK)** · **[Local files](Local-Files)** · **[Media tools](Media-Tools)**
+- **[REST API](REST-API)** · **[SDK](SDK)** · **[Local files](Local-Files)**
+
+## Picsart Media Studio
+
+Build videos, slideshows and captioned clips from your own footage and ready-made templates, by asking Claude.
+
+- **[Overview](Media-Tools)** · **[What you can do](Media-Studio-Tools)** · **[Troubleshooting](Media-Studio-Troubleshooting)**
 
 ## Model Reference
 

@@ -36,6 +36,24 @@ Typical workflow: validate the prompt in Playground, connect the agent, then gen
 
 ---
 
+## I need to build a video, deck, or captioned clip from media I already have
+
+**Use: Picsart Media Studio**
+
+A generative model is the wrong tool for this. If you need clips joined, captions burnt in, a title
+card over your own footage, a slideshow from a template, or a video reframed for a phone screen, you
+want something that assembles material you already have.
+
+[Media Studio](Media-Tools) is a separate MCP connector: you ask Claude for what you want, it
+builds the piece from your files and its templates, and renders the result. It works alongside the
+generative tools rather than replacing them — make an asset with the
+[Picsart MCP server](MCP-Quickstart), then build it into something here.
+
+- [Media Studio overview](Media-Tools)
+- [What you can do](Media-Studio-Tools)
+
+---
+
 ## I need to run generations on a schedule or as part of a script
 
 **Use: CLI**
@@ -124,6 +142,10 @@ Start at [picsart.com/ai-playground](https://picsart.com/ai-playground/). No acc
 | Iterating on a prompt until it's right | AI Playground |
 | Generating inside Claude or ChatGPT | Skills or MCP |
 | Generating inside Cursor or Windsurf | Skills or MCP |
+| Joining clips or building a slideshow | Media Studio |
+| Burning captions or titles over your own footage | Media Studio |
+| Reframing a video to vertical or square | Media Studio |
+| Transcribing speech or describing a video's content | Media Studio |
 | Batch-generating a product catalog | CLI |
 | Scheduling weekly or daily asset creation | CLI |
 | Building a CI/CD pipeline with media generation | CLI |

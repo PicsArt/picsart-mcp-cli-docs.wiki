@@ -1,8 +1,8 @@
 # Authentication
 
-All interfaces use your Picsart account via **OAuth web login** — there are no API keys to create or paste. Generation spends credits, so it always requires sign-in; browsing the catalog and inspecting models does not.
+Every interface authenticates against your Picsart account, and all of them draw on the same credit balance. Which mechanism you use depends on the interface. Generation spends credits, so it always requires sign-in; browsing the catalog and inspecting models does not.
 
-## Two authentication methods
+## Three authentication methods
 
 How you authenticate depends on which interface you're using.
 
@@ -14,7 +14,11 @@ The [SDK](SDK) and [REST API](REST-API) authenticate with an API key (bearer tok
 
 The [CLI](Installation) and [MCP](MCP-Quickstart) use OAuth web login via `gen-ai login`. You authorize once in your browser and the CLI stores a secure session token locally. No key to copy or rotate.
 
-Both methods draw from the same Picsart account and the same credit balance.
+**Picsart Media Studio: sign in through your client**
+
+[Media Studio](Media-Tools) runs on Picsart's servers rather than on your machine, so it does not use the CLI at all. You add it to your client once and sign in to Picsart in the browser window it opens. There is nothing to install and **no `gen-ai login` step**.
+
+All three methods draw from the same Picsart account and the same credit balance.
 
 ## Sign in
 
@@ -31,7 +35,9 @@ This single sign-in covers all three surfaces — the CLI, [Skills](Skills), and
 
 ## Agents (Skills & MCP)
 
-Agents authenticate through the same OAuth web login. After installing the CLI, run `gen-ai login` once on the machine; the agent (Claude Code, Cursor, Windsurf, ChatGPT, Codex) then generates using that authorized session. There are no separate keys to configure in the agent — see [Installation](Installation) and the [MCP Quickstart](MCP-Quickstart).
+For the CLI-backed surfaces, agents authenticate through the same OAuth web login. After installing the CLI, run `gen-ai login` once on the machine; the agent (Claude Code, Cursor, Windsurf, ChatGPT, Codex) then generates using that authorized session. There are no separate keys to configure in the agent — see [Installation](Installation) and the [MCP Quickstart](MCP-Quickstart).
+
+[Media Studio](Media-Tools) is the exception: it is a remote connector, so the agent signs in to it directly and `gen-ai login` plays no part.
 
 ## What needs sign-in?
 
@@ -55,7 +61,9 @@ No. The SDK and REST API use an API key (bearer token) from your account setting
 
 **Do I need a separate API key for MCP or Skills?**
 
-No. All three surfaces — CLI, MCP, and Skills — use the same OAuth session. Run `gen-ai login` once; the session is shared.
+No. The CLI, the gen-ai MCP server, and Skills all share one OAuth session — run `gen-ai login` once and it covers all three.
+
+[Media Studio](Media-Tools) is separate: you add it to your client and sign in to Picsart there. It needs neither the CLI nor an API key.
 
 **Where are my credentials stored?**
 

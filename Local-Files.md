@@ -3,14 +3,22 @@
 > **No MCP tool accepts a filesystem path**
 >
 > Every file input across the whole MCP contract — `imageUrls`, `videoUrl`, the media tools' asset
-> references, `picsart_drive`'s `url` — is an **HTTP(S) URL** or an inline `data:` URI. There is no
-> `filePath` parameter anywhere. `/Users/me/photo.jpg` will never work.
+> references, `picsart_drive`'s `url` — is an **HTTP(S) URL**. There is no `filePath` parameter
+> anywhere. `/Users/me/photo.jpg` will never work.
+>
+> Some gen-ai tools additionally accept an inline `data:` URI. On
+> [Picsart Media Studio](Media-Tools) you don't need either — it has its own uploader, which is
+> route **D** below.
 
 This is not an oversight. An MCP server runs somewhere else (Picsart's infrastructure); it has no
 access to the filesystem of the machine the agent is running on. So before any local file can be
 used as a generation input, **something on your side has to give it a URL.**
 
-There are exactly three ways to do that today. Pick by what your agent host can do.
+Pick by which connector you are using, and by what your agent host can do.
+
+> **Using Picsart Media Studio? It has its own uploader**
+>
+> Just ask Claude to open it — route **D** below. Routes A–C are for the gen-ai CLI and MCP server.
 
 ## Comparison
 
@@ -19,6 +27,7 @@ There are exactly three ways to do that today. Pick by what your agent host can 
 | **A. Picsart CLI upload** | Shell access | Anything — the general answer | Free, no tokens |
 | **B. Chat attachment** | A host that forwards attachments (e.g. the ChatGPT app) | Files the user drags into the chat | Free, no tokens |
 | **C. `data:` URI** | Nothing | Small images only, as a stopgap | **Very expensive in tokens** |
+| **D. Media Studio upload widget** | The [Media Studio](Media-Tools) connector | Any local file, on the `picsart_media_*` surface | Free, no tokens |
 
 ## A. Shell-capable agent → the Picsart CLI
 
@@ -118,6 +127,14 @@ remote URL instead of a `data:` URI:
 ```
 
 The returned CDN URL is stable and publicly fetchable by the generation and render services.
+
+## D. Media Studio → the built-in uploader
+
+[Picsart Media Studio](Media-Tools) has its own uploader. Ask Claude to open it, drop the file
+in, and carry on — it uploads straight from your browser, and you can also pick a file already in
+your Picsart Drive.
+
+Nothing to install, and no URL to produce yourself.
 
 ## More
 

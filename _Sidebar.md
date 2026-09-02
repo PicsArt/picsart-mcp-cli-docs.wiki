@@ -30,7 +30,12 @@
 - [REST API](REST-API)
 - [SDK](SDK)
 - [Local files](Local-Files)
-- [Media tools](Media-Tools)
+
+**Picsart Media Studio**
+
+- [Overview](Media-Tools)
+- [What you can do](Media-Studio-Tools)
+- [Troubleshooting](Media-Studio-Troubleshooting)
 
 **Model Reference**
 

@@ -90,9 +90,13 @@ See [ChatGPT integration](Integration-ChatGPT) or the official page at [picsart.
 
 ## Tool catalog
 
-Connecting exposes **37 tools**: the 13 generation / catalog / Drive tools below, plus the
-24-tool [`picsart_media_*` family](Media-Tools) for scene-graph compositing and
-motion graphics.
+Connecting exposes the generation, catalog and Drive tools below, plus `picsart_media_*` tools for
+building video and images out of material you already have.
+
+> **Building rather than generating?**
+>
+> **[Picsart Media Studio](Media-Tools)** is a connector dedicated to that kind of work. It is
+> added and signed in to separately, and sits happily alongside this one.
 
 Every tool is available to the agent once connected. Tools that do not spend credits are free to call as many times as needed.
 
