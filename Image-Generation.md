@@ -19,15 +19,15 @@ gen-ai generate -m flux-2-pro -p "studio shot of a ceramic cup, soft light" --ar
 |---|---|---|
 | [Google](Provider-Google) | Nano Banana Pro, Nano Banana 2, Nano Banana | Top-tier generation + natural-language editing, up to 4K |
 | [Flux](Provider-Flux) | Flux 2 Pro / Max / Flex, Flux Kontext | Crisp, controllable; reference-guided editing |
-| [OpenAI](Provider-Openai) | GPT Image 2, GPT Image 1.5 | Strong text rendering & instruction following |
+| [OpenAI](Provider-Openai) | GPT Image 2.5 Flare / Sunburst, GPT Image 2, GPT Image 1.5 | Strong text rendering & instruction following |
 | [Recraft](Provider-Recraft) | Recraft V4.1 / V4 families incl. V4 Styles (24) | True vector / SVG output; style-reference generation |
 | [Ideogram](Provider-Ideogram) | P-Image, Ideogram 4.0, v3, Character | Best-in-class typography |
 | [Seedream](Provider-Seedream) | Seedream 5.0 Lite, 4.5 | High-detail photoreal |
-| [Qwen](Provider-Qwen) | Qwen 2, Qwen 2 Pro | Generation + reference-guided editing |
+| [Qwen](Provider-Qwen) | Qwen 3.0 Pro, Qwen 2 Pro | Generation + reference-guided editing |
 | [Luma](Provider-Luma) | UNI-1, UNI-1 Max | Fast creative generation |
 | [Grok](Provider-Grok) | Grok Imagine 2.0, Imagine, Imagine Quality | Fast stylised generation |
 | [Hunyuan](Provider-Hunyuan) | Hunyuan V3 | — |
-| [Reve](Provider-Reve) | Reve | — |
+| [Meta](Provider-Meta) | Muse Image 1.0 | — |
 | [Picsart](Provider-Picsart) | SANA-Sprint, Image Edit, Makeup, Change/Remove BG, Enhance | Picsart-native editing tools |
 | [Topaz](Provider-Topaz) | Topaz Image Upscale | Upscaling & restoration |
 

@@ -1,6 +1,6 @@
 # REST API
 
-The Picsart REST API exposes the same 181 models as the CLI and MCP server over plain HTTP. Use it from Python, Ruby, Go, or any language that can make an HTTP request.
+The Picsart REST API exposes the same 201 models as the CLI and MCP server over plain HTTP. Use it from Python, Ruby, Go, or any language that can make an HTTP request.
 
 Full documentation, endpoint reference, and code examples live on the API platform:
 

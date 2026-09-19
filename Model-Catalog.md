@@ -1,6 +1,6 @@
 # Model Catalog
 
-All **181 models** from **31 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
+All **201 models** from **31 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
 
 ## Image (66)
 
@@ -27,18 +27,19 @@ All **181 models** from **31 providers**. Every model works from both the [CLI Q
 | Kling O1 Image | `kling-o1-image` | [Kling](Provider-Kling) | Text→Image |
 | Luma UNI-1 | `luma-uni-1` | [Luma](Provider-Luma) | Text→Image |
 | Luma UNI-1 Max | `luma-uni-1-max` | [Luma](Provider-Luma) | Text→Image |
+| Muse Image 1.0 | `muse-image-1.0` | [Meta](Provider-Meta) | Text→Image |
 | GPT Image 1.5 | `gpt-image-1.5` | [OpenAI](Provider-Openai) | Text→Image |
 | GPT Image 2 | `gpt-image-2` | [OpenAI](Provider-Openai) | Text→Image |
+| GPT Image 2.5 Flare | `gpt-image-2.5-flare` | [OpenAI](Provider-Openai) | Text→Image |
+| GPT Image 2.5 Sunburst | `gpt-image-2.5-sunburst` | [OpenAI](Provider-Openai) | Text→Image |
 | Enhance | `picsart-enhance` | [Picsart](Provider-Picsart) | Image→Image |
 | Flux 2 Klein 4B | `picsart-flux-2-klein` | [Picsart](Provider-Picsart) | Text→Image |
-| Picsart Angle Change | `picsart-qwen-image-edit-angle` | [Picsart](Provider-Picsart) | Image→Image |
 | Picsart Change Background | `picsart-change-bg` | [Picsart](Provider-Picsart) | Image→Image |
 | Picsart Effects | `picsart-flow` | [Picsart](Provider-Picsart) | Image→Image |
 | Picsart Image Edit | `picsart-qwen-image-edit` | [Picsart](Provider-Picsart) | Image→Image |
 | Picsart Makeup | `picsart-qwen-makeup` | [Picsart](Provider-Picsart) | Image→Image |
 | Picsart SANA-Sprint | `picsart-sana-sprint-v1` | [Picsart](Provider-Picsart) | Text→Image |
 | Remove Background | `picsart-sod-v8-2` | [Picsart](Provider-Picsart) | Image→Image |
-| Qwen 2 | `qwen-image-2` | [Qwen (Alibaba)](Provider-Qwen) | Text→Image |
 | Qwen 2 Pro | `qwen-image-2-pro` | [Qwen (Alibaba)](Provider-Qwen) | Text→Image |
 | Qwen 3.0 Pro | `qwen-image-3.0-pro` | [Qwen (Alibaba)](Provider-Qwen) | Text→Image |
 | Recraft Creative Upscale | `recraft-creative-upscale` | [Recraft](Provider-Recraft) | Image→Image |
@@ -65,7 +66,6 @@ All **181 models** from **31 providers**. Every model works from both the [CLI Q
 | Recraft V4.1 Utility Vector | `recraftv4_1_utility_vector` | [Recraft](Provider-Recraft) | Text→Image |
 | Recraft V4.1 Vector | `recraftv4_1_vector` | [Recraft](Provider-Recraft) | Text→Image |
 | Recraft Vectorize | `recraft-vectorize` | [Recraft](Provider-Recraft) | Image→Image |
-| Reve | `reve` | [Reve](Provider-Reve) | Text→Image |
 | Runway Gen4 Ref | `runway-gen4-ref` | [Runway](Provider-Runway) | Image→Image |
 | Seedream 4.5 | `seedream-4.5` | [Seedream](Provider-Seedream) | Text→Image |
 | Seedream 4.7 | `seedream-4.7` | [Seedream](Provider-Seedream) | Text→Image |
@@ -80,6 +80,7 @@ All **181 models** from **31 providers**. Every model works from both the [CLI Q
 | ByteDance OmniHuman | `bytedance-omnihuman-v1.5` | [ByteDance](Provider-Bytedance) | Image→Video |
 | ByteDance Video Enhance | `bytedance-video-enhance` | [ByteDance](Provider-Bytedance) | Video→Video |
 | Creatify Aurora HD | `creatify-aurora` | [Creatify](Provider-Creatify) | Image→Video |
+| FLUX Video Edit | `flux-video-edit` | [Flux (Black Forest Labs)](Provider-Flux) | Video→Video |
 | Flux 3 Video | `flux-3-video` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Video |
 | Flux Video Upscale | `flux-video-upscale` | [Flux (Black Forest Labs)](Provider-Flux) | Video→Video |
 | Gemini Omni | `gemini-omni-flash-preview` | [Google](Provider-Google) | Text→Video |
@@ -125,9 +126,8 @@ All **181 models** from **31 providers**. Every model works from both the [CLI Q
 | Hailuo 2.3 Pro | `hailuo-2.3-pro` | [MiniMax](Provider-Minimax) | Text→Video |
 | MiniMax H3 | `minimax-h3` | [MiniMax](Provider-Minimax) | Text→Video |
 | MiniMax H3 Max | `minimax-h3-max` | [MiniMax](Provider-Minimax) | Text→Video |
-| Sora 2 | `sora-2` | [OpenAI](Provider-Openai) | Text→Video |
-| Sora 2 Extend | `sora-2-extend` | [OpenAI](Provider-Openai) | Video→Video |
-| Sora 2 Pro | `sora-2-pro` | [OpenAI](Provider-Openai) | Text→Video |
+| MiniMax H3 Max Camera Controls | `minimax-h3-max-camera-controls` | [MiniMax](Provider-Minimax) | Image→Video |
+| MiniMax H3 Max Turbo | `minimax-h3-max-turbo` | [MiniMax](Provider-Minimax) | Text→Video |
 | OVI | `ovi` | [OVI](Provider-Ovi) | Text→Video |
 | Picsart Effects Video | `picsart-flow-video` | [Picsart](Provider-Picsart) | Image→Video |
 | PixVerse C1 | `pixverse-c1` | [PixVerse](Provider-Pixverse) | Text→Video |
@@ -162,7 +162,7 @@ All **181 models** from **31 providers**. Every model works from both the [CLI Q
 | Wan 3.0 | `wan-3.0-video` | [Wan (Alibaba)](Provider-Wan) | Text→Video |
 | Wan 3.0 Prime | `wan-3.0-video-prime` | [Wan (Alibaba)](Provider-Wan) | Text→Video |
 
-## Audio (23)
+## Audio (24)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -182,6 +182,7 @@ All **181 models** from **31 providers**. Every model works from both the [CLI Q
 | Gemini 2.5 Pro TTS | `gemini-2.5-pro-tts` | [Google](Provider-Google) | Text→Speech |
 | Lyria 3 Clip | `lyria-3-clip` | [Google](Provider-Google) | Music |
 | Lyria 3 Pro | `lyria-3-pro` | [Google](Provider-Google) | Music |
+| Lyria 3.5 | `lyria-3.5` | [Google](Provider-Google) | Music |
 | Grok TTS | `grok-tts` | [Grok (xAI)](Provider-Grok) | Text→Speech |
 | Kling T2A | `kling-t2a` | [Kling](Provider-Kling) | t2a |
 | Kling V2A | `kling-v2a` | [Kling](Provider-Kling) | v2a |
@@ -190,15 +191,34 @@ All **181 models** from **31 providers**. Every model works from both the [CLI Q
 | Seed Audio | `seed-audio-1.0` | [Seed Audio](Provider-Seedaudio) | Text→Speech |
 | Seed Audio Multilingual | `seed-audio-1.0-multilingual` | [Seed Audio](Provider-Seedaudio) | Text→Speech |
 
-## Text & Analysis (8)
+## Text & Analysis (27)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
+| Claude Fable 5 | `claude-fable-5` | [Anthropic](Provider-Anthropic) | Image→Text |
+| Claude Fable 5.1 | `claude-fable-5-1` | [Anthropic](Provider-Anthropic) | Image→Text |
 | Claude Haiku 4.5 | `claude-haiku-4-5` | [Anthropic](Provider-Anthropic) | Image→Text |
 | Claude Opus 4.8 | `claude-opus-4-8` | [Anthropic](Provider-Anthropic) | Image→Text |
+| Claude Opus 5 | `claude-opus-5` | [Anthropic](Provider-Anthropic) | Image→Text |
+| Claude Sonnet 4.5 | `claude-sonnet-4-5` | [Anthropic](Provider-Anthropic) | Image→Text |
 | Claude Sonnet 4.6 | `claude-sonnet-4-6` | [Anthropic](Provider-Anthropic) | Image→Text |
+| Claude Sonnet 5 | `claude-sonnet-5` | [Anthropic](Provider-Anthropic) | Image→Text |
+| Gemini 2.5 Flash | `gemini-2.5-flash` | [Google](Provider-Google) | Image→Text |
 | Gemini 3 Pro | `gemini-3-pro` | [Google](Provider-Google) | Video→Text |
 | Gemini 3.5 Flash Lite | `gemini-3.5-flash-lite` | [Google](Provider-Google) | Image→Text |
 | Gemini 3.6 Flash | `gemini-3.6-flash` | [Google](Provider-Google) | Image→Text |
 | Gemini 3.7 Flash | `gemini-3.7-flash` | [Google](Provider-Google) | Image→Text |
+| Gemini 3.8 Flash | `gemini-3.8-flash` | [Google](Provider-Google) | Image→Text |
+| GPT-4.1 Mini | `gpt-4.1-mini` | [OpenAI](Provider-Openai) | Image→Text |
+| GPT-4.1 Nano | `gpt-4.1-nano` | [OpenAI](Provider-Openai) | Image→Text |
+| GPT-4o | `gpt-4o` | [OpenAI](Provider-Openai) | Image→Text |
+| GPT-4o Mini | `gpt-4o-mini` | [OpenAI](Provider-Openai) | Image→Text |
+| GPT-5 | `gpt-5` | [OpenAI](Provider-Openai) | Image→Text |
+| GPT-5 Mini | `gpt-5-mini` | [OpenAI](Provider-Openai) | Image→Text |
+| GPT-5.1 | `gpt-5.1` | [OpenAI](Provider-Openai) | Image→Text |
+| GPT-5.2 | `gpt-5.2` | [OpenAI](Provider-Openai) | Image→Text |
 | GPT-5.5 | `gpt-5.5` | [OpenAI](Provider-Openai) | Image→Text |
+| GPT-5.6 Luna | `gpt-5.6-luna` | [OpenAI](Provider-Openai) | Image→Text |
+| GPT-5.6 Sol | `gpt-5.6-sol` | [OpenAI](Provider-Openai) | Image→Text |
+| GPT-5.6 Terra | `gpt-5.6-terra` | [OpenAI](Provider-Openai) | Image→Text |
+| GPT-6 Astra | `gpt-6-astra` | [OpenAI](Provider-Openai) | Image→Text |

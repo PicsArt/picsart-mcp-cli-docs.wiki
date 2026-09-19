@@ -1,6 +1,6 @@
 # MCP Quickstart
 
-The Picsart MCP server exposes the full model catalog as [Model Context Protocol](https://modelcontextprotocol.io) tools. Connect it to any MCP-compatible agent and that agent can generate image, video, and audio across 181 models using natural language or structured tool calls.
+The Picsart MCP server exposes the full model catalog as [Model Context Protocol](https://modelcontextprotocol.io) tools. Connect it to any MCP-compatible agent and that agent can generate image, video, and audio across 201 models using natural language or structured tool calls.
 
 New to MCP? Start with [What is MCP?](What-Is-MCP) first.
 
@@ -245,7 +245,7 @@ Restart the agent after adding the MCP config. Most agents load the tool list at
 
 **Which models work via MCP?**
 
-All 181 models in the catalog. There is no MCP-specific subset. Use `picsart_list_models` to filter by mode or provider, or browse the [Model Catalog](Model-Catalog).
+All 201 models in the catalog. There is no MCP-specific subset. Use `picsart_list_models` to filter by mode or provider, or browse the [Model Catalog](Model-Catalog).
 
 **Can the agent save generated files to Drive?**
 

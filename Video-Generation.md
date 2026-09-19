@@ -21,21 +21,20 @@ gen-ai generate -m kling-motion-control-v3 -p "slow push in" -i ./portrait.jpg
 
 | Type | Command | Models |
 |---|---|---|
-| `t2v` text→video | `gen-ai generate` | Seedance 2.5 / 2.0, Kling V3, Sora 2 / Pro, Veo 3.1, Gemini Omni, Wan 3.0 / 3.0 Prime, Flux 3 Video, Hailuo 2.3, LTX, Luma Ray 2, HeyGen Video Avatar |
+| `t2v` text→video | `gen-ai generate` | Seedance 2.5 / 2.0, Kling V3, Veo 3.1, Gemini Omni, Wan 3.0 / 3.0 Prime, Flux 3 Video, Hailuo 2.3, LTX, Luma Ray 2, HeyGen Video Avatar |
 | `i2v` image→video | `gen-ai generate -i` | Kling Motion Control, Wan 2.7 I2V, Runway Gen4 Ref, Picsart Effects Video, VEED Fabric, HeyGen, Creatify |
-| `v2v` video→video | `gen-ai generate --video` / `gen-ai extend` | Seedance Video Edit/Extend, Wan Video Edit, Runway Aleph, Grok Edit/Extend, LTX Extend/Retake, Sora 2 Extend |
+| `v2v` video→video | `gen-ai generate --video` / `gen-ai extend` | Seedance Video Edit/Extend, Wan Video Edit, Runway Aleph, Grok Edit/Extend, LTX Extend/Retake |
 
 ## Providers
 
 | Provider | Models | Highlights |
 |---|---|---|
-| [Seedance](Provider-Seedance) | Seedance 2.0 (+ Fast, Edit, Extend) | Reference image, keyframes, native audio, 4–15s |
+| [Seedance](Provider-Seedance) | Seedance 2.5 / 2.0 (+ Fast, Edit, Extend) | Reference image, keyframes, native audio; 2.5 supports 4–30s |
 | [Google](Provider-Google) | Veo 3.1 / Fast / Lite, Gemini Omni | 1080p+, native audio, chainable extend; Omni adds 4K + video extension |
-| [OpenAI](Provider-Openai) | Sora 2, Sora 2 Pro, Sora 2 Extend | Photoreal motion + synced audio |
 | [Kling](Provider-Kling) | Kling V3, Video O1, Motion Control, Avatar, Effects | High-motion; motion control from a still |
 | [Wan](Provider-Wan) | Wan 3.0, Wan 3.0 Prime, Wan 2.7 (t2v/i2v/r2v/edit) | Versatile, crisp detail; Prime is up to 7x faster |
 | [Runway](Provider-Runway) | Gen 4.5, Aleph, Gen4 Ref, Avatar | Editing & reference workflows |
-| [MiniMax](Provider-Minimax) | Hailuo 03, Hailuo 2.3 (+ Pro/Fast) | Up to 2K; multimodal references |
+| [MiniMax](Provider-Minimax) | MiniMax H3, H3 Max (+ Turbo / Camera Controls), Hailuo 2.3 | Up to 2K; multimodal references |
 | [LTX](Provider-Ltx) | LTX 2.3 Pro/Fast, A2V, Extend, Retake | Audio-to-video & re-takes |
 | [Luma](Provider-Luma) | Ray 2, Flash 2, Reframe | Reframing & fast generation |
 | [Picsart](Provider-Picsart) | Picsart Effects Video | Curated one-tap effect presets |
@@ -49,7 +48,7 @@ gen-ai generate -m kling-motion-control-v3 -p "slow push in" -i ./portrait.jpg
 gen-ai extend --video ./clip.mp4 -p "the camera keeps panning right" --times 2
 ```
 
-The Veo family extends `+7s` per segment; Seedance, Sora, Grok, and LTX expose dedicated extend models.
+The Veo family extends `+7s` per segment; Seedance, Grok, and LTX expose dedicated extend models.
 
 ## Common video parameters
 

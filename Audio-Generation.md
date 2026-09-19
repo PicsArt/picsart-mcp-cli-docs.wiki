@@ -1,6 +1,6 @@
 # Audio generation
 
-**23 audio models** for text-to-speech, music, sound effects, voice design, dubbing, and speech-to-speech.
+**24 audio models** for text-to-speech, music, sound effects, voice design, dubbing, and speech-to-speech.
 
 ## Quick start
 
@@ -18,7 +18,7 @@ gen-ai generate -m eleven-v3 -p "Welcome to Picsart AI Playground."
 | Type | Meaning | Models |
 |---|---|---|
 | `tts` | text → speech | Eleven v3, Multilingual v2, Voice Design v3, Gemini 2.5 Flash/Pro TTS, Grok TTS |
-| `music` | music generation | MiniMax Music v2, Lyria 3 Clip/Pro, Kling T2A |
+| `music` | music generation | MiniMax Music v2, Lyria 3.5, Lyria 3 Clip/Pro, Kling T2A |
 | `sfx` | sound effects | ElevenLabs SFX v2 |
 | `sts` | speech → speech / transform | Eleven STS v2, Multilingual STS, Audio Isolation, Dubbing |
 
@@ -26,8 +26,8 @@ gen-ai generate -m eleven-v3 -p "Welcome to Picsart AI Playground."
 
 | Provider | Models | Highlights |
 |---|---|---|
-| [ElevenLabs](Provider-Elevenlabs) | 10 — v3, Multilingual v2, SFX, STS, Dubbing, Voice Design, Audio Isolation, Voice Previews | The most complete voice suite |
-| [Google](Provider-Google) | Gemini 2.5 Flash/Pro TTS, Lyria 3 Clip/Pro | High-quality TTS + music |
+| [ElevenLabs](Provider-Elevenlabs) | 11 — v3, Multilingual v2, SFX, STS, Dubbing, Voice Design, Audio Isolation, Voice Previews | The most complete voice suite |
+| [Google](Provider-Google) | Gemini 2.5 Flash/Pro TTS, Lyria 3.5, Lyria 3 Clip/Pro | High-quality TTS + music |
 | [Kling](Provider-Kling) | Kling T2A, V2A | Text-to-audio & video-to-audio scoring |
 | [MiniMax](Provider-Minimax) | MiniMax Music v3, v2 | Full original tracks from a prompt |
 | [Grok](Provider-Grok) | Grok TTS | Fast natural speech |
