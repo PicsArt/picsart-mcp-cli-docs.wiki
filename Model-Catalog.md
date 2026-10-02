@@ -1,14 +1,20 @@
 # Model Catalog
 
-All **201 models** from **31 providers**. Every model works from both the [CLI Quickstart](CLI-Quickstart) and [MCP Quickstart](MCP-Quickstart) with the same id. Click a provider for CLI + MCP examples and parameters.
+All **223 models** from **28 providers**. This lists the SDK production catalog. CLI and MCP availability depends on the installed or deployed version. Click a provider for CLI + MCP examples and parameters.
 
-## Image (66)
+## Image (71)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
+| Seedream 4.5 | `seedream-4.5` | [ByteDance](Provider-Bytedance) | Text→Image |
+| Seedream 4.7 | `seedream-4.7` | [ByteDance](Provider-Bytedance) | Text→Image |
+| Seedream 5.0 Flash | `seedream-5.0-flash` | [ByteDance](Provider-Bytedance) | Text→Image |
+| Seedream 5.0 Lite | `seedream-5.0-lite` | [ByteDance](Provider-Bytedance) | Text→Image |
+| Seedream 5.0 Pro | `seedream-5.0-pro` | [ByteDance](Provider-Bytedance) | Text→Image |
 | Flux 2 Flex | `flux-2-flex` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Image |
 | Flux 2 Max | `flux-2-max` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Image |
 | Flux 2 Pro | `flux-2-pro` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Image |
+| Flux 3 Image | `flux-3-image` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Image |
 | Flux Kontext Max | `flux-kontext-max` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Image |
 | Flux Kontext Pro | `flux-kontext-pro` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Image |
 | Nano Banana | `gemini-2.5-flash-image` | [Google](Provider-Google) | Text→Image |
@@ -20,6 +26,8 @@ All **201 models** from **31 providers**. Every model works from both the [CLI Q
 | Grok Imagine Quality | `grok-imagine-image-quality` | [Grok (xAI)](Provider-Grok) | Text→Image |
 | Hunyuan V3 | `hunyuan-v3` | [Hunyuan](Provider-Hunyuan) | Text→Image |
 | Ideogram 4.0 | `ideogram-v4` | [Ideogram](Provider-Ideogram) | Text→Image |
+| Ideogram 4.5 | `ideogram-4-5` | [Ideogram](Provider-Ideogram) | Text→Image |
+| Ideogram 4.5 Precise Edit | `ideogram-4-5-precise-edit` | [Ideogram](Provider-Ideogram) | Image→Image |
 | Ideogram Character | `ideogram-character` | [Ideogram](Provider-Ideogram) | Image→Image |
 | Ideogram P-Image | `ideogram-p-image` | [Ideogram](Provider-Ideogram) | Text→Image |
 | Ideogram v3 | `ideogram-v3` | [Ideogram](Provider-Ideogram) | Text→Image |
@@ -58,6 +66,7 @@ All **201 models** from **31 providers**. Every model works from both the [CLI Q
 | Recraft V4 Styles Vector | `recraftv4_styles_vector` | [Recraft](Provider-Recraft) | Text→Image |
 | Recraft V4 Vector | `recraftv4_vector` | [Recraft](Provider-Recraft) | Text→Image |
 | Recraft V4.1 | `recraftv4_1` | [Recraft](Provider-Recraft) | Text→Image |
+| Recraft V4.1 Flash | `recraftv4_1_flash` | [Recraft](Provider-Recraft) | Text→Image |
 | Recraft V4.1 Pro | `recraftv4_1_pro` | [Recraft](Provider-Recraft) | Text→Image |
 | Recraft V4.1 Pro Vector | `recraftv4_1_pro_vector` | [Recraft](Provider-Recraft) | Text→Image |
 | Recraft V4.1 Utility | `recraftv4_1_utility` | [Recraft](Provider-Recraft) | Text→Image |
@@ -67,19 +76,28 @@ All **201 models** from **31 providers**. Every model works from both the [CLI Q
 | Recraft V4.1 Vector | `recraftv4_1_vector` | [Recraft](Provider-Recraft) | Text→Image |
 | Recraft Vectorize | `recraft-vectorize` | [Recraft](Provider-Recraft) | Image→Image |
 | Runway Gen4 Ref | `runway-gen4-ref` | [Runway](Provider-Runway) | Image→Image |
-| Seedream 4.5 | `seedream-4.5` | [Seedream](Provider-Seedream) | Text→Image |
-| Seedream 4.7 | `seedream-4.7` | [Seedream](Provider-Seedream) | Text→Image |
-| Seedream 5.0 Lite | `seedream-5.0-lite` | [Seedream](Provider-Seedream) | Text→Image |
-| Seedream 5.0 Pro | `seedream-5.0-pro` | [Seedream](Provider-Seedream) | Text→Image |
 | Topaz Image Upscale | `topaz-upscale-image` | [Topaz](Provider-Topaz) | Image→Image |
 
-## Video (84)
+## Video (91)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
 | ByteDance OmniHuman | `bytedance-omnihuman-v1.5` | [ByteDance](Provider-Bytedance) | Image→Video |
 | ByteDance Video Enhance | `bytedance-video-enhance` | [ByteDance](Provider-Bytedance) | Video→Video |
+| Seedance 2.0 | `seedance-2.0` | [ByteDance](Provider-Bytedance) | Text→Video |
+| Seedance 2.0 Fast | `seedance-2.0-fast` | [ByteDance](Provider-Bytedance) | Text→Video |
+| Seedance 2.0 Fast Video Edit | `seedance-2.0-fast-video-edit` | [ByteDance](Provider-Bytedance) | Video→Video |
+| Seedance 2.0 Fast Video Extend | `seedance-2.0-fast-video-extend` | [ByteDance](Provider-Bytedance) | Video→Video |
+| Seedance 2.0 Mini | `seedance-2.0-mini` | [ByteDance](Provider-Bytedance) | Text→Video |
+| Seedance 2.0 Mini Video Edit | `seedance-2.0-mini-video-edit` | [ByteDance](Provider-Bytedance) | Video→Video |
+| Seedance 2.0 Mini Video Extend | `seedance-2.0-mini-video-extend` | [ByteDance](Provider-Bytedance) | Video→Video |
+| Seedance 2.0 Video Edit | `seedance-2.0-video-edit` | [ByteDance](Provider-Bytedance) | Video→Video |
+| Seedance 2.0 Video Extend | `seedance-2.0-video-extend` | [ByteDance](Provider-Bytedance) | Video→Video |
+| Seedance 2.5 | `seedance-2.5` | [ByteDance](Provider-Bytedance) | Text→Video |
+| Seedance 2.5 Video Edit | `seedance-2.5-video-edit` | [ByteDance](Provider-Bytedance) | Video→Video |
+| Seedance 2.5 Video Extend | `seedance-2.5-video-extend` | [ByteDance](Provider-Bytedance) | Video→Video |
 | Creatify Aurora HD | `creatify-aurora` | [Creatify](Provider-Creatify) | Image→Video |
+| Creatify Boreal | `creatify-boreal` | [Creatify](Provider-Creatify) | Text→Video |
 | FLUX Video Edit | `flux-video-edit` | [Flux (Black Forest Labs)](Provider-Flux) | Video→Video |
 | Flux 3 Video | `flux-3-video` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Video |
 | Flux Video Upscale | `flux-video-upscale` | [Flux (Black Forest Labs)](Provider-Flux) | Video→Video |
@@ -111,8 +129,12 @@ All **201 models** from **31 providers**. Every model works from both the [CLI Q
 | LTX 2.3 Audio-to-Video | `ltx-2.3-a2v` | [LTX (Lightricks)](Provider-Ltx) | Audio→Video |
 | LTX 2.3 Extend | `ltx-v2.3-extend` | [LTX (Lightricks)](Provider-Ltx) | Video→Video |
 | LTX 2.3 Fast | `ltx-v2.3-fast` | [LTX (Lightricks)](Provider-Ltx) | Text→Video |
+| LTX 2.3 Outpaint | `ltx-v2.3-outpaint` | [LTX (Lightricks)](Provider-Ltx) | Video→Video |
 | LTX 2.3 Pro | `ltx-v2.3-pro` | [LTX (Lightricks)](Provider-Ltx) | Text→Video |
+| LTX 2.3 Reframe | `ltx-v2.3-reframe` | [LTX (Lightricks)](Provider-Ltx) | Video→Video |
 | LTX 2.3 Retake | `ltx-v2.3-retake` | [LTX (Lightricks)](Provider-Ltx) | Video→Video |
+| LTX 2.5 Fast | `ltx-v2.5-fast` | [LTX (Lightricks)](Provider-Ltx) | Text→Video |
+| LTX 2.5 Pro | `ltx-v2.5-pro` | [LTX (Lightricks)](Provider-Ltx) | Text→Video |
 | Luma Flash 2 | `luma-ray-flash-2` | [Luma](Provider-Luma) | Image→Video |
 | Luma Flash 2 Reframe | `luma-ray-flash-2-reframe-video` | [Luma](Provider-Luma) | Video→Video |
 | Luma Ray 2 | `luma-ray-2` | [Luma](Provider-Luma) | Text→Video |
@@ -127,6 +149,8 @@ All **201 models** from **31 providers**. Every model works from both the [CLI Q
 | MiniMax H3 | `minimax-h3` | [MiniMax](Provider-Minimax) | Text→Video |
 | MiniMax H3 Max | `minimax-h3-max` | [MiniMax](Provider-Minimax) | Text→Video |
 | MiniMax H3 Max Camera Controls | `minimax-h3-max-camera-controls` | [MiniMax](Provider-Minimax) | Image→Video |
+| MiniMax H3 Max Extend | `minimax-h3-max-extend` | [MiniMax](Provider-Minimax) | Video→Video |
+| MiniMax H3 Max Lip Sync | `minimax-h3-max-lip-sync` | [MiniMax](Provider-Minimax) | Image→Video |
 | MiniMax H3 Max Turbo | `minimax-h3-max-turbo` | [MiniMax](Provider-Minimax) | Text→Video |
 | OVI | `ovi` | [OVI](Provider-Ovi) | Text→Video |
 | Picsart Effects Video | `picsart-flow-video` | [Picsart](Provider-Picsart) | Image→Video |
@@ -139,18 +163,6 @@ All **201 models** from **31 providers**. Every model works from both the [CLI Q
 | Runway Aleph 2 | `runway-aleph2` | [Runway](Provider-Runway) | Video→Video |
 | Runway Avatar | `runway-avatar-video` | [Runway](Provider-Runway) | Text→Video |
 | Runway Gen 4.5 | `runway-gen4.5` | [Runway](Provider-Runway) | Text→Video |
-| Seedance 2.0 | `seedance-2.0` | [Seedance](Provider-Seedance) | Text→Video |
-| Seedance 2.0 Fast | `seedance-2.0-fast` | [Seedance](Provider-Seedance) | Text→Video |
-| Seedance 2.0 Fast Video Edit | `seedance-2.0-fast-video-edit` | [Seedance](Provider-Seedance) | Video→Video |
-| Seedance 2.0 Fast Video Extend | `seedance-2.0-fast-video-extend` | [Seedance](Provider-Seedance) | Video→Video |
-| Seedance 2.0 Mini | `seedance-2.0-mini` | [Seedance](Provider-Seedance) | Text→Video |
-| Seedance 2.0 Mini Video Edit | `seedance-2.0-mini-video-edit` | [Seedance](Provider-Seedance) | Video→Video |
-| Seedance 2.0 Mini Video Extend | `seedance-2.0-mini-video-extend` | [Seedance](Provider-Seedance) | Video→Video |
-| Seedance 2.0 Video Edit | `seedance-2.0-video-edit` | [Seedance](Provider-Seedance) | Video→Video |
-| Seedance 2.0 Video Extend | `seedance-2.0-video-extend` | [Seedance](Provider-Seedance) | Video→Video |
-| Seedance 2.5 | `seedance-2.5` | [Seedance](Provider-Seedance) | Text→Video |
-| Seedance 2.5 Video Edit | `seedance-2.5-video-edit` | [Seedance](Provider-Seedance) | Video→Video |
-| Seedance 2.5 Video Extend | `seedance-2.5-video-extend` | [Seedance](Provider-Seedance) | Video→Video |
 | Topaz Video Upscale | `topaz-upscale-video` | [Topaz](Provider-Topaz) | Video→Video |
 | VEED Fabric 1.0 | `veed-fabric-v1` | [VEED](Provider-Veed) | Image→Video |
 | VEED Fabric 1.0 Fast | `veed-fabric-v1-fast` | [VEED](Provider-Veed) | Image→Video |
@@ -162,24 +174,33 @@ All **201 models** from **31 providers**. Every model works from both the [CLI Q
 | Wan 3.0 | `wan-3.0-video` | [Wan (Alibaba)](Provider-Wan) | Text→Video |
 | Wan 3.0 Prime | `wan-3.0-video-prime` | [Wan (Alibaba)](Provider-Wan) | Text→Video |
 
-## Audio (24)
+## Audio (31)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
 | Async Flash v1.0 | `async-flash-v1` | [Async](Provider-Async) | Text→Speech |
+| Seed Audio | `seed-audio-1.0` | [ByteDance](Provider-Bytedance) | Text→Speech |
+| Seed Audio Multilingual | `seed-audio-1.0-multilingual` | [ByteDance](Provider-Bytedance) | Text→Speech |
 | Eleven Audio Isolation | `eleven-audio-isolation` | [ElevenLabs](Provider-Elevenlabs) | Speech→Speech |
+| Eleven Dialogue v3 | `eleven-text-to-dialogue` | [ElevenLabs](Provider-Elevenlabs) | Text→Speech |
+| Eleven Dialogue v4 | `eleven-dialogue-v4` | [ElevenLabs](Provider-Elevenlabs) | Text→Speech |
 | Eleven Dubbing | `eleven-dubbing` | [ElevenLabs](Provider-Elevenlabs) | Speech→Speech |
 | Eleven Multilingual STS v2 | `eleven-multilingual-sts-v2` | [ElevenLabs](Provider-Elevenlabs) | Speech→Speech |
 | Eleven Multilingual v2 | `eleven-multilingual-v2` | [ElevenLabs](Provider-Elevenlabs) | Text→Speech |
 | Eleven STS v2 | `eleven-sts-v2` | [ElevenLabs](Provider-Elevenlabs) | Speech→Speech |
+| Eleven Video to Music | `eleven-video-to-music` | [ElevenLabs](Provider-Elevenlabs) | v2a |
 | Eleven Voice Design Multilingual v2 | `eleven-voice-design-v2` | [ElevenLabs](Provider-Elevenlabs) | Text→Speech |
 | Eleven Voice Design v3 | `eleven-voice-design-v3` | [ElevenLabs](Provider-Elevenlabs) | Text→Speech |
 | Eleven Voice Previews | `eleven-voice-create` | [ElevenLabs](Provider-Elevenlabs) | Text→Speech |
 | Eleven v3 | `eleven-v3` | [ElevenLabs](Provider-Elevenlabs) | Text→Speech |
+| Eleven v4 | `eleven-v4` | [ElevenLabs](Provider-Elevenlabs) | Text→Speech |
+| Eleven v4 Turbo | `eleven-v4-turbo` | [ElevenLabs](Provider-Elevenlabs) | Text→Speech |
 | ElevenLabs Music v2 | `elevenlabs-music-v2` | [ElevenLabs](Provider-Elevenlabs) | Music |
 | ElevenLabs SFX v2 | `elevenlabs-sfx` | [ElevenLabs](Provider-Elevenlabs) | Sound FX |
 | Gemini 2.5 Flash TTS | `gemini-2.5-flash-tts` | [Google](Provider-Google) | Text→Speech |
 | Gemini 2.5 Pro TTS | `gemini-2.5-pro-tts` | [Google](Provider-Google) | Text→Speech |
+| Gemini 3.8 Flash Lite TTS | `gemini-3.8-flash-lite-tts` | [Google](Provider-Google) | Text→Speech |
+| Gemini 3.8 Flash TTS | `gemini-3.8-flash-tts` | [Google](Provider-Google) | Text→Speech |
 | Lyria 3 Clip | `lyria-3-clip` | [Google](Provider-Google) | Music |
 | Lyria 3 Pro | `lyria-3-pro` | [Google](Provider-Google) | Music |
 | Lyria 3.5 | `lyria-3.5` | [Google](Provider-Google) | Music |
@@ -188,10 +209,8 @@ All **201 models** from **31 providers**. Every model works from both the [CLI Q
 | Kling V2A | `kling-v2a` | [Kling](Provider-Kling) | v2a |
 | MiniMax Music v2 | `minimax-music-v2` | [MiniMax](Provider-Minimax) | Music |
 | MiniMax Music v3 | `minimax-music-v3` | [MiniMax](Provider-Minimax) | Music |
-| Seed Audio | `seed-audio-1.0` | [Seed Audio](Provider-Seedaudio) | Text→Speech |
-| Seed Audio Multilingual | `seed-audio-1.0-multilingual` | [Seed Audio](Provider-Seedaudio) | Text→Speech |
 
-## Text & Analysis (27)
+## Text & Analysis (30)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -203,6 +222,7 @@ All **201 models** from **31 providers**. Every model works from both the [CLI Q
 | Claude Sonnet 4.5 | `claude-sonnet-4-5` | [Anthropic](Provider-Anthropic) | Image→Text |
 | Claude Sonnet 4.6 | `claude-sonnet-4-6` | [Anthropic](Provider-Anthropic) | Image→Text |
 | Claude Sonnet 5 | `claude-sonnet-5` | [Anthropic](Provider-Anthropic) | Image→Text |
+| Eleven Scribe v2 | `eleven-speech-to-text` | [ElevenLabs](Provider-Elevenlabs) | a2t |
 | Gemini 2.5 Flash | `gemini-2.5-flash` | [Google](Provider-Google) | Image→Text |
 | Gemini 3 Pro | `gemini-3-pro` | [Google](Provider-Google) | Video→Text |
 | Gemini 3.5 Flash Lite | `gemini-3.5-flash-lite` | [Google](Provider-Google) | Image→Text |
@@ -222,3 +242,5 @@ All **201 models** from **31 providers**. Every model works from both the [CLI Q
 | GPT-5.6 Sol | `gpt-5.6-sol` | [OpenAI](Provider-Openai) | Image→Text |
 | GPT-5.6 Terra | `gpt-5.6-terra` | [OpenAI](Provider-Openai) | Image→Text |
 | GPT-6 Astra | `gpt-6-astra` | [OpenAI](Provider-Openai) | Image→Text |
+| GPT-6 Luna | `gpt-6-luna` | [OpenAI](Provider-Openai) | Image→Text |
+| GPT-6 Sol | `gpt-6-sol` | [OpenAI](Provider-Openai) | Image→Text |

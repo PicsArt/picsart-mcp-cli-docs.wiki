@@ -1,6 +1,6 @@
 # OpenAI
 
-**Modes:** image · text · **Models:** 17
+**Modes:** image · text · **Models:** 19
 
 **Vendor:** [OpenAI](https://developers.openai.com/docs/guides/image-generation) · **Official API docs:** [OpenAI Developer Docs](https://developers.openai.com/docs/guides/image-generation)
 
@@ -15,6 +15,8 @@ OpenAI provides GPT Image generation and GPT text and image-understanding models
 | `gpt-image-2` | GPT Image 2 | `t2i` |
 | `gpt-image-1.5` | GPT Image 1.5 | `t2i` |
 | `gpt-6-astra` | GPT-6 Astra | `i2t` |
+| `gpt-6-sol` | GPT-6 Sol | `i2t` |
+| `gpt-6-luna` | GPT-6 Luna | `i2t` |
 | `gpt-5.6-sol` | GPT-5.6 Sol | `i2t` |
 | `gpt-5.6-terra` | GPT-5.6 Terra | `i2t` |
 | `gpt-5.6-luna` | GPT-5.6 Luna | `i2t` |
@@ -62,7 +64,7 @@ Input type: `t2i`
 | `aspectRatio` | `--ar` | enum | `1:1` · `3:2` · `2:3` · `16:9` · `9:16` · `4:3` · `3:4` · `auto` (default `1:1`) |
 | `quality` | `--quality` | enum | `max` · `xhigh` · `high` · `medium` · `low` (default `high`) |
 | `background` | `--background` | enum | `opaque` · `transparent` (default `opaque`) |
-| `outputFormat` | `--format` | enum | `png` · `jpeg` · `webp` (default `png`) |
+| `outputFormat` | `--output-format` | enum | `png` · `jpeg` · `webp` (default `png`) |
 | `count` | `-n` | enum | `1` · `2` · `4` · `6` · `8` · `10` (default `1`) |
 | `imageUrls` | `-i` | file | image (up to 16) |
 
@@ -78,7 +80,7 @@ Input type: `t2i`
 | `aspectRatio` | `--ar` | enum | `1:1` · `3:2` · `2:3` · `16:9` · `9:16` · `4:3` · `3:4` · `auto` (default `1:1`) |
 | `quality` | `--quality` | enum | `max` · `xhigh` · `high` · `medium` · `low` (default `high`) |
 | `background` | `--background` | enum | `opaque` · `transparent` (default `opaque`) |
-| `outputFormat` | `--format` | enum | `png` · `jpeg` · `webp` (default `png`) |
+| `outputFormat` | `--output-format` | enum | `png` · `jpeg` · `webp` (default `png`) |
 | `count` | `-n` | enum | `1` · `2` · `4` · `6` · `8` · `10` (default `1`) |
 | `imageUrls` | `-i` | file | image (up to 16) |
 
@@ -93,7 +95,7 @@ Input type: `t2i`
 | `prompt` | `-p` | text | **required** |
 | `aspectRatio` | `--ar` | enum | `1:1` · `3:2` · `2:3` · `16:9` · `9:16` · `4:3` · `3:4` · `auto` (default `1:1`) |
 | `quality` | `--quality` | enum | `high` · `medium` · `low` (default `high`) |
-| `outputFormat` | `--format` | enum | `png` · `jpeg` · `webp` (default `png`) |
+| `outputFormat` | `--output-format` | enum | `png` · `jpeg` · `webp` (default `png`) |
 | `count` | `-n` | enum | `1` · `2` · `4` · `6` · `8` · `10` (default `1`) |
 | `imageUrls` | `-i` | file | image (up to 5) |
 
@@ -109,13 +111,37 @@ Input type: `t2i`
 | `aspectRatio` | `--ar` | enum | `1:1` · `3:2` · `2:3` · `16:9` · `9:16` · `4:3` · `3:4` (default `1:1`) |
 | `quality` | `--quality` | enum | `high` · `medium` · `low` (default `high`) |
 | `background` | `--background` | enum | `opaque` · `transparent` (default `opaque`) |
-| `outputFormat` | `--format` | enum | `png` · `jpeg` · `webp` (default `png`) |
+| `outputFormat` | `--output-format` | enum | `png` · `jpeg` · `webp` (default `png`) |
 | `count` | `-n` | enum | `1` · `2` · `4` · `6` · `8` · `10` (default `1`) |
 | `imageUrls` | `-i` | file | image (up to 5) |
 
 ### `gpt-6-astra` — GPT-6 Astra
 
 [Try `gpt-6-astra` in Playground ↗](https://picsart.com/ai-playground/?model=gpt-6-astra)
+
+Input type: `i2t`
+
+| Param | CLI flag | Type | Values |
+|---|---|---|---|
+| `prompt` | `-p` | text | **required** |
+| `imageUrls` | `-i` | file | image (up to 8) |
+| `thinking` | `--thinking` | enum | `off` · `low` · `medium` · `high` (default `off`) |
+
+### `gpt-6-sol` — GPT-6 Sol
+
+[Try `gpt-6-sol` in Playground ↗](https://picsart.com/ai-playground/?model=gpt-6-sol)
+
+Input type: `i2t`
+
+| Param | CLI flag | Type | Values |
+|---|---|---|---|
+| `prompt` | `-p` | text | **required** |
+| `imageUrls` | `-i` | file | image (up to 8) |
+| `thinking` | `--thinking` | enum | `off` · `low` · `medium` · `high` (default `off`) |
+
+### `gpt-6-luna` — GPT-6 Luna
+
+[Try `gpt-6-luna` in Playground ↗](https://picsart.com/ai-playground/?model=gpt-6-luna)
 
 Input type: `i2t`
 

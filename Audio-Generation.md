@@ -1,6 +1,6 @@
 # Audio generation
 
-**24 audio models** for text-to-speech, music, sound effects, voice design, dubbing, and speech-to-speech.
+**31 audio models** for text-to-speech, music, sound effects, voice design, dubbing, and speech-to-speech.
 
 ## Quick start
 

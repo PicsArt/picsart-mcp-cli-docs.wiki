@@ -2,6 +2,21 @@
 
 Notable changes to the Picsart model catalog and these docs. Newest first. The catalog is served by `@picsart/ai-sdk`; the same models are reachable from the [CLI](CLI-Quickstart), the [MCP server](MCP-Quickstart), and [Skills](Skills).
 
+## 2026-10-02
+
+**SDK 6.23.0 catalog refresh — 223 production models across 28 providers.**
+The comparison with the last published catalog adds 22 models and removes none.
+Additions include Flux 3 Image, Ideogram 4.5, GPT-6, LTX 2.5, Eleven v4, and Gemini 3.8 speech models.
+Seedance, Seedream, and Seed Audio now sit under ByteDance; their model IDs remain unchanged.
+Provider tables include current parameters. Preview models remain excluded.
+See the [complete model list and availability notes](SDK-6-23-Update).
+
+## 2026-09-29
+
+**MCP docs corrected to match the live server.** The Picsart MCP server is hosted at `https://api.picsart.com/gen-ai/mcp`. Agents connect to it over HTTP and sign in to Picsart in the browser, so it needs **no gen-ai CLI, no `gen-ai login` and no API key**. Earlier pages described a local `gen-ai-mcp` command, required the CLI as a prerequisite, or pointed some integrations at a different address with an API key. All of those instructions were wrong and have been replaced on the [MCP Quickstart](MCP-Quickstart), [Installation](Installation), [Authentication](Authentication) and every [integration guide](Integrations). The tool catalog also drops `picsart_music_studio` (not available), adds the viewing and progress tools, and fixes the `picsart_remove_bg` example (it takes one `image` URL). AnythingLLM Desktop now connects through the `mcp-remote` bridge, and the [integrations index](Integrations) lists every supported agent plus the ones that cannot connect yet (NemoClaw, AnythingLLM Docker).
+
+**CLI docs checked against `@picsart/gen-ai` 2.78.0.** Removed flags and commands the CLI does not have (`--script`, `--dry-run` and `--no-download` on `generate`, short flags on `pricing`, `gen-ai extend`), documented that generations save to Drive by default, rewrote the batch guide for the real JSON manifest format (`jobs[]` with `id`) and output folder, and added CI authentication via `PICSART_ACCESS_TOKEN` / `PICSART_USER_ID`.
+
 ## 2026-09-19
 
 **SDK 6.2.3 catalog refresh — 201 models across 31 providers.** Compared with the previously published catalog: 26 additions, 6 removals; Meta joins and Reve leaves the active provider list. The SDK upgrade from 6.0.0 adds 11 text models and changes result metadata and Seedance color-depth handling. See the [complete update and migration guide](SDK-6-2-Update).

@@ -1,6 +1,6 @@
 # Picsart CLI & MCP
 
-**AI generation for your terminal & agents.** Generate image, video, and audio across **201 models from 31 providers** — from your terminal with the gen-ai CLI, or from any AI agent via Skills and MCP.
+**AI generation for your terminal & agents.** Generate image, video, and audio across **223 models from 28 providers** — from your terminal with the gen-ai CLI, or from any AI agent via Skills and MCP.
 
 > 📘 This is the GitHub Wiki edition of the docs. A themed version (with interactive model catalog) lives in the [repo](https://github.com/PicsArt/picsart-mcp-cli-docs).
 
@@ -38,8 +38,8 @@ Build videos, slideshows and captioned clips from your own footage and ready-mad
 ## Model Reference
 
 - **[Model Reference](Model-Reference)** — overview
-- **[Model Catalog](Model-Catalog)** — all 201 models
-- **[Providers](Providers)** — all 31 providers
+- **[Model Catalog](Model-Catalog)** — all 223 models
+- **[Providers](Providers)** — all 28 providers
 - By mode: [Image](Image-Generation) · [Video](Video-Generation) · [Audio](Audio-Generation)
 
 ## Changelog
