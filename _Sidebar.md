@@ -44,6 +44,8 @@
 - [Image](Image-Generation)
 - [Video](Video-Generation)
 - [Audio](Audio-Generation)
+- [Text](Text-And-Analysis)
+- [JSON](Structured-JSON)
 
 **Providers**
 
@@ -73,6 +75,7 @@
 - [Recraft](Provider-Recraft)
 - [Runway](Provider-Runway)
 - [Topaz](Provider-Topaz)
+- [TypeSafe](Provider-Typesafe)
 - [VEED](Provider-Veed)
 - [Videography](Provider-Videography)
 - [Wan (Alibaba)](Provider-Wan)

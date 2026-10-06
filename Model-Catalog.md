@@ -1,8 +1,8 @@
 # Model Catalog
 
-All **223 models** from **28 providers**. This lists the SDK production catalog. CLI and MCP availability depends on the installed or deployed version. Click a provider for CLI + MCP examples and parameters.
+All **222 models** from **29 providers**. This lists the SDK production catalog. CLI and MCP availability depends on the installed or deployed version. Click a provider for CLI + MCP examples and parameters.
 
-## Image (71)
+## Image (72)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -20,6 +20,7 @@ All **223 models** from **28 providers**. This lists the SDK production catalog.
 | Nano Banana | `gemini-2.5-flash-image` | [Google](Provider-Google) | Text→Image |
 | Nano Banana 2 | `gemini-3.1-flash-image` | [Google](Provider-Google) | Text→Image |
 | Nano Banana 2 Lite | `gemini-3.1-flash-lite-image` | [Google](Provider-Google) | Text→Image |
+| Nano Banana 2.1 | `gemini-nano-banana-2.1` | [Google](Provider-Google) | Text→Image |
 | Nano Banana Pro | `gemini-3-pro-image` | [Google](Provider-Google) | Text→Image |
 | Grok Imagine | `grok-imagine-image` | [Grok (xAI)](Provider-Grok) | Text→Image |
 | Grok Imagine 2.0 | `grok-imagine-image-2.0` | [Grok (xAI)](Provider-Grok) | Text→Image |
@@ -78,7 +79,7 @@ All **223 models** from **28 providers**. This lists the SDK production catalog.
 | Runway Gen4 Ref | `runway-gen4-ref` | [Runway](Provider-Runway) | Image→Image |
 | Topaz Image Upscale | `topaz-upscale-image` | [Topaz](Provider-Topaz) | Image→Image |
 
-## Video (91)
+## Video (88)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -116,6 +117,7 @@ All **223 models** from **28 providers**. This lists the SDK production catalog.
 | Happy Horse 1.1 | `happyhorse-1.1-t2v` | [Happy Horse](Provider-Happyhorse) | Text→Video |
 | Happy Horse 1.1 Ref-to-Video | `happyhorse-1.1-r2v` | [Happy Horse](Provider-Happyhorse) | Image→Video |
 | HeyGen Talking Photo | `heygen-talking-photo` | [HeyGen](Provider-Heygen) | Image→Video |
+| HeyGen Video | `heygen-video-1` | [HeyGen](Provider-Heygen) | Text→Video |
 | HeyGen Video Avatar | `heygen-video-avatar` | [HeyGen](Provider-Heygen) | Text→Video |
 | Kling Avatar | `kling-avatar` | [Kling](Provider-Kling) | Image→Video |
 | Kling Motion Control 2.6 | `kling-motion-control` | [Kling](Provider-Kling) | Image→Video |
@@ -135,10 +137,6 @@ All **223 models** from **28 providers**. This lists the SDK production catalog.
 | LTX 2.3 Retake | `ltx-v2.3-retake` | [LTX (Lightricks)](Provider-Ltx) | Video→Video |
 | LTX 2.5 Fast | `ltx-v2.5-fast` | [LTX (Lightricks)](Provider-Ltx) | Text→Video |
 | LTX 2.5 Pro | `ltx-v2.5-pro` | [LTX (Lightricks)](Provider-Ltx) | Text→Video |
-| Luma Flash 2 | `luma-ray-flash-2` | [Luma](Provider-Luma) | Image→Video |
-| Luma Flash 2 Reframe | `luma-ray-flash-2-reframe-video` | [Luma](Provider-Luma) | Video→Video |
-| Luma Ray 2 | `luma-ray-2` | [Luma](Provider-Luma) | Text→Video |
-| Luma Ray 2 Reframe | `luma-ray-2-reframe-video` | [Luma](Provider-Luma) | Video→Video |
 | Luma Ray 3.2 | `luma-ray-3.2` | [Luma](Provider-Luma) | Text→Video |
 | Luma Ray 3.2 Edit | `luma-ray-3.2-edit` | [Luma](Provider-Luma) | Video→Video |
 | Luma Ray 3.2 Reframe | `luma-ray-3.2-reframe-video` | [Luma](Provider-Luma) | Video→Video |
@@ -222,7 +220,7 @@ All **223 models** from **28 providers**. This lists the SDK production catalog.
 | Claude Sonnet 4.5 | `claude-sonnet-4-5` | [Anthropic](Provider-Anthropic) | Image→Text |
 | Claude Sonnet 4.6 | `claude-sonnet-4-6` | [Anthropic](Provider-Anthropic) | Image→Text |
 | Claude Sonnet 5 | `claude-sonnet-5` | [Anthropic](Provider-Anthropic) | Image→Text |
-| Eleven Scribe v2 | `eleven-speech-to-text` | [ElevenLabs](Provider-Elevenlabs) | a2t |
+| Eleven Scribe v2 | `eleven-speech-to-text` | [ElevenLabs](Provider-Elevenlabs) | Audio→Text |
 | Gemini 2.5 Flash | `gemini-2.5-flash` | [Google](Provider-Google) | Image→Text |
 | Gemini 3 Pro | `gemini-3-pro` | [Google](Provider-Google) | Video→Text |
 | Gemini 3.5 Flash Lite | `gemini-3.5-flash-lite` | [Google](Provider-Google) | Image→Text |
@@ -244,3 +242,9 @@ All **223 models** from **28 providers**. This lists the SDK production catalog.
 | GPT-6 Astra | `gpt-6-astra` | [OpenAI](Provider-Openai) | Image→Text |
 | GPT-6 Luna | `gpt-6-luna` | [OpenAI](Provider-Openai) | Image→Text |
 | GPT-6 Sol | `gpt-6-sol` | [OpenAI](Provider-Openai) | Image→Text |
+
+## Structured JSON (1)
+
+| Model | id | Provider | Type |
+|---|---|---|---|
+| Jev | `typesafe-evaluate` | [TypeSafe](Provider-Typesafe) | Text→Text |

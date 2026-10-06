@@ -1,6 +1,6 @@
 # Picsart CLI & MCP
 
-**AI generation for your terminal & agents.** Generate image, video, and audio across **223 models from 28 providers** — from your terminal with the gen-ai CLI, or from any AI agent via Skills and MCP.
+**AI generation for your terminal & agents.** Generate image, video, and audio across **222 models from 29 providers** — from your terminal with the gen-ai CLI, or from any AI agent via Skills and MCP.
 
 > 📘 This is the GitHub Wiki edition of the docs. A themed version (with interactive model catalog) lives in the [repo](https://github.com/PicsArt/picsart-mcp-cli-docs).
 
@@ -38,12 +38,12 @@ Build videos, slideshows and captioned clips from your own footage and ready-mad
 ## Model Reference
 
 - **[Model Reference](Model-Reference)** — overview
-- **[Model Catalog](Model-Catalog)** — all 223 models
-- **[Providers](Providers)** — all 28 providers
-- By mode: [Image](Image-Generation) · [Video](Video-Generation) · [Audio](Audio-Generation)
+- **[Model Catalog](Model-Catalog)** — all 222 models
+- **[Providers](Providers)** — all 29 providers
+- By mode: [Image](Image-Generation) · [Video](Video-Generation) · [Audio](Audio-Generation) · [Text](Text-And-Analysis) · [JSON](Structured-JSON)
 
 ## Changelog
 
 - **[Changelog](Changelog)** — new models, providers, and docs updates
 
-> **Prefer a visual UI?** The [AI Playground app](https://picsart.com/ai-playground/) is the point-and-click web app for the same catalog.
+> **Prefer a visual UI?** The [AI Playground app](https://picsart.com/ai-playground/) provides a point-and-click interface for supported models; JSON evaluation uses the SDK.

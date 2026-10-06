@@ -1,6 +1,6 @@
 # Video generation
 
-**91 video models** across text-to-video, image-to-video, video-to-video editing, and clip extension.
+**88 video models** across text-to-video, image-to-video, video-to-video editing, and clip extension.
 
 ## Quick start
 
@@ -21,7 +21,7 @@ gen-ai generate -m kling-motion-control-v3 -p "slow push in" -i ./portrait.jpg
 
 | Type | Command | Models |
 |---|---|---|
-| `t2v` text→video | `gen-ai generate` | Seedance 2.5 / 2.0, Kling V3, Veo 3.1, Gemini Omni, Wan 3.0 / 3.0 Prime, Flux 3 Video, Hailuo 2.3, LTX, Luma Ray 2, HeyGen Video Avatar |
+| `t2v` text→video | `gen-ai generate` | Seedance 2.5 / 2.0, Kling V3, Veo 3.1, Gemini Omni, Wan 3.0 / 3.0 Prime, Flux 3 Video, Hailuo 2.3, LTX, Luma Ray 3.2, HeyGen Video, HeyGen Video Avatar |
 | `i2v` image→video | `gen-ai generate -i` | Kling Motion Control, Wan 2.7 I2V, Runway Gen4 Ref, Picsart Effects Video, VEED Fabric, HeyGen, Creatify |
 | `v2v` video→video | `gen-ai generate --video` (or `--video-urls`) | Seedance Video Edit/Extend, Wan Video Edit, Runway Aleph, Grok Edit/Extend, LTX Extend/Retake |
 
@@ -36,7 +36,7 @@ gen-ai generate -m kling-motion-control-v3 -p "slow push in" -i ./portrait.jpg
 | [Runway](Provider-Runway) | Gen 4.5, Aleph, Gen4 Ref, Avatar | Editing & reference workflows |
 | [MiniMax](Provider-Minimax) | MiniMax H3, H3 Max (+ Turbo / Camera Controls), Hailuo 2.3 | Up to 2K; multimodal references |
 | [LTX](Provider-Ltx) | LTX 2.3 Pro/Fast, A2V, Extend, Retake | Audio-to-video & re-takes |
-| [Luma](Provider-Luma) | Ray 2, Flash 2, Reframe | Reframing & fast generation |
+| [Luma](Provider-Luma) | Ray 3.2, Edit, Reframe | Reframing & fast generation |
 | [Picsart](Provider-Picsart) | Picsart Effects Video | Curated one-tap effect presets |
 | [Grok](Provider-Grok) | Imagine Video, Edit, Extend | — |
 | [VEED](Provider-Veed) · [HeyGen](Provider-Heygen) · [Creatify](Provider-Creatify) | Fabric, Talking Photo, Aurora | Avatar / talking-photo |
