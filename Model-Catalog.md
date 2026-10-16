@@ -1,8 +1,8 @@
 # Model Catalog
 
-All **222 models** from **29 providers**. This lists the SDK production catalog. CLI and MCP availability depends on the installed or deployed version. Click a provider for CLI + MCP examples and parameters.
+All **238 models** from **32 providers**. This lists the SDK production catalog. CLI and MCP availability depends on the installed or deployed version. Click a provider for CLI + MCP examples and parameters.
 
-## Image (72)
+## Image (73)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -15,6 +15,7 @@ All **222 models** from **29 providers**. This lists the SDK production catalog.
 | Flux 2 Max | `flux-2-max` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Image |
 | Flux 2 Pro | `flux-2-pro` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Image |
 | Flux 3 Image | `flux-3-image` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Image |
+| Flux 3 Image Klein | `flux-3-image-klein` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Image |
 | Flux Kontext Max | `flux-kontext-max` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Image |
 | Flux Kontext Pro | `flux-kontext-pro` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Image |
 | Nano Banana | `gemini-2.5-flash-image` | [Google](Provider-Google) | Text→Image |
@@ -79,11 +80,12 @@ All **222 models** from **29 providers**. This lists the SDK production catalog.
 | Runway Gen4 Ref | `runway-gen4-ref` | [Runway](Provider-Runway) | Image→Image |
 | Topaz Image Upscale | `topaz-upscale-image` | [Topaz](Provider-Topaz) | Image→Image |
 
-## Video (88)
+## Video (96)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
 | ByteDance OmniHuman | `bytedance-omnihuman-v1.5` | [ByteDance](Provider-Bytedance) | Image→Video |
+| ByteDance OmniHuman 2.0 | `bytedance-omnihuman-v2.0` | [ByteDance](Provider-Bytedance) | Image→Video |
 | ByteDance Video Enhance | `bytedance-video-enhance` | [ByteDance](Provider-Bytedance) | Video→Video |
 | Seedance 2.0 | `seedance-2.0` | [ByteDance](Provider-Bytedance) | Text→Video |
 | Seedance 2.0 Fast | `seedance-2.0-fast` | [ByteDance](Provider-Bytedance) | Text→Video |
@@ -99,9 +101,10 @@ All **222 models** from **29 providers**. This lists the SDK production catalog.
 | Seedance 2.5 Video Extend | `seedance-2.5-video-extend` | [ByteDance](Provider-Bytedance) | Video→Video |
 | Creatify Aurora HD | `creatify-aurora` | [Creatify](Provider-Creatify) | Image→Video |
 | Creatify Boreal | `creatify-boreal` | [Creatify](Provider-Creatify) | Text→Video |
+| Video Depth Anything | `depth-anything-video` | [Depth Anything](Provider-Depth-anything) | Video→Video |
 | FLUX Video Edit | `flux-video-edit` | [Flux (Black Forest Labs)](Provider-Flux) | Video→Video |
 | Flux 3 Video | `flux-3-video` | [Flux (Black Forest Labs)](Provider-Flux) | Text→Video |
-| Flux Video Upscale | `flux-video-upscale` | [Flux (Black Forest Labs)](Provider-Flux) | Video→Video |
+| Flux 3 Video Upscale | `flux-video-upscale` | [Flux (Black Forest Labs)](Provider-Flux) | Video→Video |
 | Gemini Omni | `gemini-omni-flash-preview` | [Google](Provider-Google) | Text→Video |
 | Gemini Omni 1.1 Flash | `gemini-omni-1.1-flash-preview` | [Google](Provider-Google) | Text→Video |
 | Veo 3.1 | `veo-3.1` | [Google](Provider-Google) | Text→Video |
@@ -111,6 +114,7 @@ All **222 models** from **29 providers**. This lists the SDK production catalog.
 | Grok Extend Video | `grok-extend-video` | [Grok (xAI)](Provider-Grok) | Video→Video |
 | Grok Imagine 1.0 | `grok-imagine-video` | [Grok (xAI)](Provider-Grok) | Text→Video |
 | Grok Imagine 1.5 | `grok-imagine-video-1.5` | [Grok (xAI)](Provider-Grok) | Text→Video |
+| Grok Imagine 1.5 Lite | `grok-imagine-video-1.5-lite` | [Grok (xAI)](Provider-Grok) | Text→Video |
 | Happy Horse 1.0 | `happyhorse-1.0-t2v` | [Happy Horse](Provider-Happyhorse) | Text→Video |
 | Happy Horse 1.0 Ref-to-Video | `happyhorse-1.0-r2v` | [Happy Horse](Provider-Happyhorse) | Image→Video |
 | Happy Horse 1.0 Video Edit | `happyhorse-1.0-video-edit` | [Happy Horse](Provider-Happyhorse) | Video→Video |
@@ -119,6 +123,8 @@ All **222 models** from **29 providers**. This lists the SDK production catalog.
 | HeyGen Talking Photo | `heygen-talking-photo` | [HeyGen](Provider-Heygen) | Image→Video |
 | HeyGen Video | `heygen-video-1` | [HeyGen](Provider-Heygen) | Text→Video |
 | HeyGen Video Avatar | `heygen-video-avatar` | [HeyGen](Provider-Heygen) | Text→Video |
+| Kling 4.0 | `kling-v4` | [Kling](Provider-Kling) | Text→Video |
+| Kling 4.0 Omni | `kling-v4-omni` | [Kling](Provider-Kling) | Text→Video |
 | Kling Avatar | `kling-avatar` | [Kling](Provider-Kling) | Image→Video |
 | Kling Motion Control 2.6 | `kling-motion-control` | [Kling](Provider-Kling) | Image→Video |
 | Kling Motion Control V3 | `kling-motion-control-v3` | [Kling](Provider-Kling) | Image→Video |
@@ -140,6 +146,7 @@ All **222 models** from **29 providers**. This lists the SDK production catalog.
 | Luma Ray 3.2 | `luma-ray-3.2` | [Luma](Provider-Luma) | Text→Video |
 | Luma Ray 3.2 Edit | `luma-ray-3.2-edit` | [Luma](Provider-Luma) | Video→Video |
 | Luma Ray 3.2 Reframe | `luma-ray-3.2-reframe-video` | [Luma](Provider-Luma) | Video→Video |
+| SAM 3 Video | `sam-3-video` | [Meta](Provider-Meta) | Video→Video |
 | Hailuo 2.3 | `hailuo-2.3` | [MiniMax](Provider-Minimax) | Text→Video |
 | Hailuo 2.3 Fast | `hailuo-2.3-fast` | [MiniMax](Provider-Minimax) | Image→Video |
 | Hailuo 2.3 Fast Pro | `hailuo-2.3-fast-pro` | [MiniMax](Provider-Minimax) | Image→Video |
@@ -149,7 +156,9 @@ All **222 models** from **29 providers**. This lists the SDK production catalog.
 | MiniMax H3 Max Camera Controls | `minimax-h3-max-camera-controls` | [MiniMax](Provider-Minimax) | Image→Video |
 | MiniMax H3 Max Extend | `minimax-h3-max-extend` | [MiniMax](Provider-Minimax) | Video→Video |
 | MiniMax H3 Max Lip Sync | `minimax-h3-max-lip-sync` | [MiniMax](Provider-Minimax) | Image→Video |
+| MiniMax H3 Max Relight | `minimax-h3-max-relight` | [MiniMax](Provider-Minimax) | Video→Video |
 | MiniMax H3 Max Turbo | `minimax-h3-max-turbo` | [MiniMax](Provider-Minimax) | Text→Video |
+| Mirelo SFX 2.0 (Video to Video) | `mirelo-sfx-2.0-video-to-video` | [Mirelo](Provider-Mirelo) | Video→Video |
 | OVI | `ovi` | [OVI](Provider-Ovi) | Text→Video |
 | Picsart Effects Video | `picsart-flow-video` | [Picsart](Provider-Picsart) | Image→Video |
 | PixVerse C1 | `pixverse-c1` | [PixVerse](Provider-Pixverse) | Text→Video |
@@ -172,7 +181,7 @@ All **222 models** from **29 providers**. This lists the SDK production catalog.
 | Wan 3.0 | `wan-3.0-video` | [Wan (Alibaba)](Provider-Wan) | Text→Video |
 | Wan 3.0 Prime | `wan-3.0-video-prime` | [Wan (Alibaba)](Provider-Wan) | Text→Video |
 
-## Audio (31)
+## Audio (33)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
@@ -207,14 +216,17 @@ All **222 models** from **29 providers**. This lists the SDK production catalog.
 | Kling V2A | `kling-v2a` | [Kling](Provider-Kling) | v2a |
 | MiniMax Music v2 | `minimax-music-v2` | [MiniMax](Provider-Minimax) | Music |
 | MiniMax Music v3 | `minimax-music-v3` | [MiniMax](Provider-Minimax) | Music |
+| Mirelo SFX 2.0 (Text to Audio) | `mirelo-sfx-2.0-text-to-audio` | [Mirelo](Provider-Mirelo) | t2a |
+| Mirelo SFX 2.0 (Video to Audio) | `mirelo-sfx-2.0-video-to-audio` | [Mirelo](Provider-Mirelo) | v2a |
 
-## Text & Analysis (30)
+## Text & Analysis (35)
 
 | Model | id | Provider | Type |
 |---|---|---|---|
 | Claude Fable 5 | `claude-fable-5` | [Anthropic](Provider-Anthropic) | Image→Text |
 | Claude Fable 5.1 | `claude-fable-5-1` | [Anthropic](Provider-Anthropic) | Image→Text |
 | Claude Haiku 4.5 | `claude-haiku-4-5` | [Anthropic](Provider-Anthropic) | Image→Text |
+| Claude Haiku 5.5 | `claude-haiku-5-5` | [Anthropic](Provider-Anthropic) | Image→Text |
 | Claude Opus 4.8 | `claude-opus-4-8` | [Anthropic](Provider-Anthropic) | Image→Text |
 | Claude Opus 5 | `claude-opus-5` | [Anthropic](Provider-Anthropic) | Image→Text |
 | Claude Sonnet 4.5 | `claude-sonnet-4-5` | [Anthropic](Provider-Anthropic) | Image→Text |
@@ -227,6 +239,10 @@ All **222 models** from **29 providers**. This lists the SDK production catalog.
 | Gemini 3.6 Flash | `gemini-3.6-flash` | [Google](Provider-Google) | Image→Text |
 | Gemini 3.7 Flash | `gemini-3.7-flash` | [Google](Provider-Google) | Image→Text |
 | Gemini 3.8 Flash | `gemini-3.8-flash` | [Google](Provider-Google) | Image→Text |
+| Gemini 4 Argon | `gemini-4-argon` | [Google](Provider-Google) | Video→Text |
+| Grok 4.7 | `grok-4.7` | [Grok (xAI)](Provider-Grok) | Image→Text |
+| Kimi K3 | `kimi-k3` | [Kimi](Provider-Kimi) | Image→Text |
+| MiniMax H3 Context IR | `minimax-h3-context-ir` | [MiniMax](Provider-Minimax) | Video→Text |
 | GPT-4.1 Mini | `gpt-4.1-mini` | [OpenAI](Provider-Openai) | Image→Text |
 | GPT-4.1 Nano | `gpt-4.1-nano` | [OpenAI](Provider-Openai) | Image→Text |
 | GPT-4o | `gpt-4o` | [OpenAI](Provider-Openai) | Image→Text |

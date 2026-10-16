@@ -1,6 +1,6 @@
 # Audio generation
 
-**31 audio models** for text-to-speech, music, sound effects, voice design, dubbing, and speech-to-speech.
+**33 audio models** for text-to-speech, music, sound effects, voice design, dubbing, and speech-to-speech.
 
 ## Quick start
 
@@ -32,6 +32,7 @@ gen-ai generate -m eleven-v3 -p "Welcome to Picsart AI Playground."
 | [MiniMax](Provider-Minimax) | MiniMax Music v3, v2 | Full original tracks from a prompt |
 | [Grok](Provider-Grok) | Grok TTS | Fast natural speech |
 | [Seed Audio](Provider-Seedaudio) | Seed Audio, Seed Audio Multilingual | 20 languages, named voices, and voice cloning |
+| [Mirelo](Provider-Mirelo) | Mirelo SFX 2.0 (Text to Audio, Video to Audio) | Sound effects and video-synced soundtracks |
 
 ## Common audio parameters
 

@@ -1,6 +1,6 @@
 # Image generation
 
-**72 image models** spanning text-to-image, image editing, inpainting, style transfer, background tools, upscaling, and vector/SVG output.
+**73 image models** spanning text-to-image, image editing, inpainting, style transfer, background tools, upscaling, and vector/SVG output.
 
 ## Quick start
 
@@ -18,7 +18,7 @@ gen-ai generate -m flux-2-pro -p "studio shot of a ceramic cup, soft light" --ar
 | Provider | Models | Highlights |
 |---|---|---|
 | [Google](Provider-Google) | Nano Banana Pro, Nano Banana 2.1, Nano Banana 2, Nano Banana | Top-tier generation + natural-language editing, up to 4K |
-| [Flux](Provider-Flux) | Flux 2 Pro / Max / Flex, Flux Kontext | Crisp, controllable; reference-guided editing |
+| [Flux](Provider-Flux) | Flux 3 Image / Klein, Flux 2 Pro / Max / Flex, Flux Kontext | Crisp, controllable; up to 10 references, 4K |
 | [OpenAI](Provider-Openai) | GPT Image 2.5 Flare / Sunburst, GPT Image 2, GPT Image 1.5 | Strong text rendering & instruction following |
 | [Recraft](Provider-Recraft) | Recraft V4.1 / V4 families incl. V4 Styles (25) | True vector / SVG output; style-reference generation |
 | [Ideogram](Provider-Ideogram) | P-Image, Ideogram 4.0, v3, Character | Best-in-class typography |

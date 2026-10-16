@@ -1,6 +1,6 @@
 # Video generation
 
-**88 video models** across text-to-video, image-to-video, video-to-video editing, and clip extension.
+**96 video models** across text-to-video, image-to-video, video-to-video editing, and clip extension.
 
 ## Quick start
 
@@ -31,7 +31,7 @@ gen-ai generate -m kling-motion-control-v3 -p "slow push in" -i ./portrait.jpg
 |---|---|---|
 | [Seedance](Provider-Seedance) | Seedance 2.5 / 2.0 (+ Fast, Edit, Extend) | Reference image, keyframes, native audio; 2.5 supports 4–30s |
 | [Google](Provider-Google) | Veo 3.1 / Fast / Lite, Gemini Omni | 1080p+, native audio; Omni adds 4K + video extension |
-| [Kling](Provider-Kling) | Kling V3, Video O1, Motion Control, Avatar, Effects | High-motion; motion control from a still |
+| [Kling](Provider-Kling) | Kling 4.0, 4.0 Omni, V3, Video O1, Motion Control, Avatar, Effects | Up to 30s at 1080p; motion control from a still |
 | [Wan](Provider-Wan) | Wan 3.0, Wan 3.0 Prime, Wan 2.7 (t2v/i2v/r2v/edit) | Versatile, crisp detail; Prime is up to 7x faster |
 | [Runway](Provider-Runway) | Gen 4.5, Aleph, Gen4 Ref, Avatar | Editing & reference workflows |
 | [MiniMax](Provider-Minimax) | MiniMax H3, H3 Max (+ Turbo / Camera Controls), Hailuo 2.3 | Up to 2K; multimodal references |
@@ -40,7 +40,8 @@ gen-ai generate -m kling-motion-control-v3 -p "slow push in" -i ./portrait.jpg
 | [Picsart](Provider-Picsart) | Picsart Effects Video | Curated one-tap effect presets |
 | [Grok](Provider-Grok) | Imagine Video, Edit, Extend | — |
 | [VEED](Provider-Veed) · [HeyGen](Provider-Heygen) · [Creatify](Provider-Creatify) | Fabric, Talking Photo, Aurora | Avatar / talking-photo |
-| [ByteDance](Provider-Bytedance) · [OVI](Provider-Ovi) · [Videography](Provider-Videography) · [HappyHorse](Provider-Happyhorse) | Video Enhance, OmniHuman, OVI, Videography, Happy Horse | Specialized |
+| [ByteDance](Provider-Bytedance) · [OVI](Provider-Ovi) · [Videography](Provider-Videography) · [HappyHorse](Provider-Happyhorse) | Video Enhance, OmniHuman 2.0, OVI, Videography, Happy Horse | Specialized |
+| [Meta](Provider-Meta) · [Depth Anything](Provider-Depth-anything) · [Mirelo](Provider-Mirelo) | SAM 3 Video, Video Depth Anything, Mirelo SFX 2.0 (Video to Video) | Segmentation, depth maps, synced soundtracks |
 
 ## Extending clips
 
